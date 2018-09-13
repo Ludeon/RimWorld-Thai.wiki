@@ -1,5 +1,3 @@
-# Words Book
-
 List translations of commons or technical specific words.
 
 We need some sort of consent list to get translators on the same page,
