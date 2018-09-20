@@ -23,10 +23,12 @@ to reduces ambiguity, mistake and improves translation overall.
 
 เปิด link ด้วย browser และใช้ Ctrl+F ค้นหาคำที่ต้องการได้
 
-- [วิกิพีเดีย:บอตแก้คำผิด](https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%B4%E0%B8%81%E0%B8%B4%E0%B8%9E%E0%B8%B5%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2:%E0%B8%9A%E0%B8%AD%E0%B8%95/%E0%B8%9A%E0%B8%AD%E0%B8%95%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%84%E0%B8%B3%E0%B8%9C%E0%B8%B4%E0%B8%94)
-- [คำที่มักเขียนผิด](https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%B3%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9C%E0%B8%B4%E0%B8%94)
+- [วิกิพีเดีย:บอตแก้คำผิด](https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%B4%E0%B8%81%E0%B8%B4%E0%B8%9E%E0%B8%B5%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2:%E0%B8%9A%E0%B8%AD%E0%B8%95/%E0%B8%9A%E0%B8%AD%E0%B8%95%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%84%E0%B8%B3%E0%B8%9C%E0%B8%B4%E0%B8%94) - มีคำเขียนแบบทัพศัพท์อยู่พอสมควร
+- [คำที่มักเขียนผิดในภาษาไทย](https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%B3%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9C%E0%B8%B4%E0%B8%94)
 
 ## ข้อมูลช่วย
+
+หากต้องการข้อมูลเฉพาะเกี่ยวกับเกมเพิ่ม
 
 * https://rimworldwiki.com/wiki/Main_Page
 
@@ -112,9 +114,9 @@ Silver       | แร่เงิน                 | ไม่ใช้คำ�
 ชื่อ Quadrums ทั้ง 4 เป็นการเล่นคำจากชื่อเดือน
 
 - Aprimay (April May)
-- Jugust (January Augest)
+- Jugust (July Augest)
 - Septober (September October)
-- Decembary (December February)
+- Decembary (December January)
 
 จึงไม่มีคำแปลในภาษาไทย มีสองทางเลือก คือ ไม่แปลปล่อยไว้ (ปัจจุบัน) กับ เขียนคำอ่านทัพศัพท์ไป
 
@@ -160,4 +162,54 @@ Silver       | แร่เงิน                 | ไม่ใช้คำ�
  desert              | ทะเลทราย     
  extreme desert      | ทะเลทรายสุดขั้ว 
  lake                | ทะเลสาป      
- ocean               | มหาสมุทร        
+ ocean               | มหาสมุทร              
+
+ ## ตัวละคร
+
+ ![](https://rimworldwiki.com/images/7/76/Anatmoy_of_the_pawn.png)
+
+ Part          | Translation 
+:--------------|:------------
+ head          | หัว          
+ brain         | สมอง        
+ skull         | กระโหลก     
+ ear           | หู           
+ eye           | ตา          
+ nose          | จมูก         
+ jaw           | กราม        
+ neck          | ลำคอ        
+ shoulder      | ไหล่         
+ clavicle      | ไหปลาร้า     
+ arm           | แขน         
+ humerus       | ต้นแขน       
+ radius        | ท่อนแขน      
+ hand          | มือ          
+ finger        | นิ้ว          
+ thumb         | นิ้วโป้ง       
+ index finger  | นิ้วชี้         
+ middle finger | นิ้วกลาง      
+ ring finger   | นิ้วนาง       
+ pinky finger  | นิ้วก้อย       
+ torso         | ลำตัว        
+ sternum       | สันอก        
+ ribs          | ซี่โครง       
+ spine         | สันหลัง       
+ pelvis        | เชิงกราน     
+ waist         | เอว         
+ leg           | ขา          
+ femur         | โคนขา       
+ tibia         | หน้าแข้ง      
+ foot          | เท้า         
+ toe           | นิ้วเท้า       
+ big toe       | นิ้วโป้งเท้า    
+ second toe    | นิ้วชี้เท้า      
+ third toe     | นิ้วกลางเท้า   
+ fourth toe    | นิ้วนางเท้า    
+ little toe    | นิ้วก้อยเท้า  
+
+ ## ผลกระทบ
+
+ Effect | Translation 
+:-------|:------------
+ Stun   | มึนงง, มึน    
+ Blunt  | กระแทก       
