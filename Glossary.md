@@ -26,7 +26,7 @@ to reduces ambiguity, mistake and improves translation overall.
 - [วิกิพีเดีย:บอตแก้คำผิด](https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%B4%E0%B8%81%E0%B8%B4%E0%B8%9E%E0%B8%B5%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2:%E0%B8%9A%E0%B8%AD%E0%B8%95/%E0%B8%9A%E0%B8%AD%E0%B8%95%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%84%E0%B8%B3%E0%B8%9C%E0%B8%B4%E0%B8%94)
 - [คำที่มักเขียนผิด](https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%B3%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9C%E0%B8%B4%E0%B8%94)
 
-## อ้างอิง
+## ข้อมูลช่วย
 
 * https://rimworldwiki.com/wiki/Main_Page
 
@@ -70,7 +70,8 @@ to reduces ambiguity, mistake and improves translation overall.
  Pods         | กระสวย               | คำว่า `Pod` นี้ หมายถึงยานเล็กๆใช้ในการเดินทาง เช่น `Escape Pods` (กระสวยหลบหนี) , `Drop Pods` (กระสวยทิ้งดิ่ง), `Transport Pods` (กระสวยขนส่ง) เป็นต้น
  Save Game   | เซฟเกม, เซฟ           | ไม่ใช้คำว่า `บันทึก` เพราะจะไปสับสนกับคำแปลของ `Log`                                   
  Scenario    | โครงเรื่อง              | *ดูข้อมูลเพิ่มเติมหัวข้อด้านล่าง*
- Seed        | Seed                 | คำเฉพาะทาง ไม่แปล                                                                
+ Seed        | Seed                 | คำเฉพาะทาง ไม่แปล 
+ Settlement  | ถิ่นฐาน               | หรือ `ฐาน`
  Steam       | Steam                | ชื่อเฉพาะ ไม่แปล                                                                   
  Stockpile   | คลัง, คลังเก็บของ         |
  Stockpile Zone | โซนเก็บของ         |
@@ -80,7 +81,8 @@ to reduces ambiguity, mistake and improves translation overall.
  Trainability | ศักยภาพการฝึก        | หรือ `ศักยภาพในการฝึกฝน`, `ศักยภาพเมื่อฝึกฝน`
  Tribe       | เผ่าชน               | หรือ `เผ่า`
  Tribesman   | ชนเผ่า                |
- Unforbid    | ถอนห้าม, ไม่หวงห้าม     |                                                                                 
+ Unforbid    | ถอนห้าม, ไม่หวงห้าม     |                     
+ Waypoint    | เวย์พอยท์              |                                                          
  Workshop    | Workshop             | ชื่อเฉพาะ ไม่แปล                                                                   
 
 ## ทรัพยากร
@@ -154,7 +156,7 @@ Silver       | แร่เงิน                 | ไม่ใช้คำ�
  temperate swamp     | บึงเขตอบอุ่น    
  tropical rainforest | ป่าดิบชื้น       
  tropical swamp      | บึงดงดิบ       
- arid shrubland      | ทุ่งไม้พุ่มแล้ง    
+ arid shrubland      | ทุ่งแล้งไม้พุ่ม    
  desert              | ทะเลทราย     
  extreme desert      | ทะเลทรายสุดขั้ว 
  lake                | ทะเลสาป      
