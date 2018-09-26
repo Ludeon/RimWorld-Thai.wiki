@@ -1,1 +1,4 @@
-Welcome to the RimWorld-Thai wiki!
+Want some direction?
+
+- ### See [glossary](../Glossary)
+- Read [Commit Message Guidelines](../Commit-Message-Guidelines)
