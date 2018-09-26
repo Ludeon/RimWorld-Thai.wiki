@@ -42,7 +42,7 @@ Docs: details in Readme
 Clean: for RimWorld version Y.X.N compatible
 ```
 
-## Formatting the Commit Message
+### Formatting the Commit Message
 Each commit message consists of a **header**, a **body** and a **footer**.
 
 The **header** has a special format that includes: a **type** and a **subject**:
@@ -57,7 +57,7 @@ The **header** has a special format that includes: a **type** and a **subject**:
 
 The **header** is mandatory.
 
-### Revert
+#### Revert
 If the commit reverts a previous commit, it should begin with `Revert: `, followed by the header
 of the reverted commit.
 
@@ -66,7 +66,7 @@ being reverted.
 
 A commit with this format is automatically created by the `git revert` command.
 
-### Type
+#### Type
 Capitalize first letter.
 
 Must be one of the following:
@@ -79,20 +79,20 @@ Must be one of the following:
 * __Docs__ -- documentation only changes
 * __Clean__ -- specially for when after game updated, run In-Game Cleaner tool and fixed game-breaking changes
 
-### Subject
+#### Subject
 The subject contains succinct description of the change:
 
 * use the imperative, present tense: "change" not "changed" nor "changes"
 * no dot (.) at the end
 
-### Body
+#### Body
 Just as in the **subject**, use the imperative, present tense: "change" not "changed" nor "changes".
 
 Explain what and why you have done something.
 
 In most cases, you can leave out details about how a change has been made.
 
-### Footer
+#### Footer
 The place to reference GitHub issues that this commit closes.
 
 Platform will automatically converts issue ids (e.g. #123) to links referring to the related issue.
@@ -103,7 +103,7 @@ Platform will automatically converts issue ids (e.g. #123) to links referring to
 Fixes #123, #124
 ```
 
-## Great git commit message style
+### Great git commit message style
 * Use the imperative mood
 * Separate header from body with a blank line
 * Capitalize the header and each paragraph
@@ -111,7 +111,7 @@ Fixes #123, #124
 * Wrap lines at 72 characters
 * Use the body to explain what and why you have done something.
 
-## Information in commit messages
+### Information in commit messages
 * Describe why a change is being made.
 * How does it address the issue?
 * What effects does the patch have?
@@ -124,6 +124,6 @@ Fixes #123, #124
 
 Details for each point and good commit message examples can be found on https://wiki.openstack.org/wiki/GitCommitMessages#Information_in_commit_messages
 
-## Sources
+### Sources
 * https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53
 * https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#commits
