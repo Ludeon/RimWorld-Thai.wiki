@@ -79,6 +79,7 @@ Factions            | ฝักฝ่าย, ฝ่าย            |          
 Factor              | ปัจจัย                   |                                |
 Flagstone           | หินปูพื้น                | แผ่นหินปูพื้น                  |
 Forbid              | ห้าม                     | หวงห้าม                        |
+โurniture           | เฟอร์นิเจอร์             |                                | จริงๆภาษาไทยมีคำว่า `เครื่องเรือน`
 Generate            | สร้าง                    | ให้กำเนิด                      |
 Goodwill            | ไมตรีจิต                 |                                |
 History             | ประวัติศาสตร์            |                                | พิมพ์เต็มๆ เพราะคำว่า `ประวัติ` ใช้แปลคำ `record` ไปแล้ว
@@ -93,6 +94,7 @@ Level               | ระดับ                    | เลเวล      
 Log                 | บันทึก                   |                                | (Log ที่เป็นการ logging ข้อมูลต่างๆ ไม่ใช่หมายถึง Log ที่แปลว่า ไม้ซุง)
 Material            | วัสดุ                    |                                |
 Mental Break        | สติแตก                   |                                |
+Mental state        | สภาพจิต                  |                                |
 Misc                | เบ็ดเตล็ด                |                                |
 Mods                | Mods                     |                                | หรือจะทับศัพท์ว่า `ม็อด` ไปเลย?? *[[ขอความเห็น](https://ludeon.com/forums/index.php?topic=45589.0)]*
 Multiplier          | ทวีคูณ                   | ตัวคูณ                         |
@@ -304,6 +306,18 @@ Stab       | แทง
 ## Drugs
 
 คำที่มีในภาษาไทยจะแปลไทย นอกนั้นใช้ภาษาอังกฤษ 
+
+กำหนดใน `ChemicalDef`, `NeedDef`
+
+Drug     | Translation
+---------|------------
+Alcohol  | แอลกอฮอล์
+ambrosia | กระยาทิพย์
+Go-juice | Go-juice
+Luciferium | Luciferium
+Psychite | Psychite
+Smokeleaf | Smokeleaf
+Wake-up | Wake-up
 
 *(... รอเพิ่มรายละเอียด ยังแปลไปไม่ถึง ...)*
 
