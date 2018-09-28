@@ -1,4 +1,4 @@
-List translations of commons or technical specific words.
+List translation of commons or technical specific words.
 
 We need some sort of consent list to get translators on the same page,
 to reduces ambiguity, mistake and improves translation overall.
@@ -9,12 +9,11 @@ to reduces ambiguity, mistake and improves translation overall.
 - [Tech levels](#tech-levels)
 - [Materials](#materials)
 - [Items](#items)
-- [Ship](#ship)
 - [Pawn kinds](#pawn-kinds)
 - [Creatures](#creatures)
-- [Body parts](#body-parts)
 - [Effects](#effects)
 - [Drugs](#drugs)
+- [Body parts](#body-parts)
 - [Biomes](#biomes)
 - [Events](#events)
 - [Scenario](#scenario)
@@ -40,19 +39,17 @@ to reduces ambiguity, mistake and improves translation overall.
 * https://rimworldgame.com/backstory
 * https://rimworldwiki.com/wiki/Main_Page
 * https://ludeon.com/forums/index.php?topic=43979.0
-- [พจนานุกรมคำใหม่ ฉบับราชบัณฑิตยสถาน](https://th.wiktionary.org/wiki/ดัชนี:พจนานุกรมคำใหม่_ฉบับราชบัณฑิตยสถาน/ก) - คำตลาด หมายถึงคำนิยมพูดปากกัน ที่ไม่มีในพจนานุกรม
-- [บอตแก้คำผิด ของวิกิพีเดีย](https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%B4%E0%B8%81%E0%B8%B4%E0%B8%9E%E0%B8%B5%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2:%E0%B8%9A%E0%B8%AD%E0%B8%95/%E0%B8%9A%E0%B8%AD%E0%B8%95%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%84%E0%B8%B3%E0%B8%9C%E0%B8%B4%E0%B8%94) - มีคำทับศัพท์ ที่เขียนผิดบ่อยในระดับหนึ่ง
+- [พจนานุกรมคำใหม่ ฉบับราชบัณฑิตยสถาน](https://th.wiktionary.org/wiki/ดัชนี:พจนานุกรมคำใหม่_ฉบับราชบัณฑิตยสถาน/ก) - คำตลาด หมายถึงคำนิยมพูดปาก ที่ไม่มีในพจนานุกรม
+- [บอตแก้คำผิด ของวิกิพีเดีย](https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%B4%E0%B8%81%E0%B8%B4%E0%B8%9E%E0%B8%B5%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2:%E0%B8%9A%E0%B8%AD%E0%B8%95/%E0%B8%9A%E0%B8%AD%E0%B8%95%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%84%E0%B8%B3%E0%B8%9C%E0%B8%B4%E0%B8%94) - มีคำทับศัพท์ที่เขียนผิดบ่อย
 - [คำที่มักเขียนผิด ในภาษาไทย](https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%B3%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9C%E0%B8%B4%E0%B8%94)
 
 ## General
 
-ในการแปลโปรแกรม ข้อความส่วนมากเป็นในส่วนติดต่อผู้ใช้ (User Interface) ซะเยอะ หมายความว่า ผู้เล่นจะเห็นคำนั้นไปตลอดเวลาที่เล่นเกม
+ในการแปลโปรแกรม ข้อความส่วนมากเป็นในส่วนติดต่อผู้ใช้ (User Interface) ซะเยอะ
 
-เล่นสิบชั่วโมง ก็เห็นกันอยู่สิบชั่วโมง จนจำขึ้นใจบางที ความคงที่ (Consistency) ในการใช้คำจึงมีความสำคัญมาก 
+หมายความว่าผู้เล่นจะเห็นคำนั้นไปตลอดเวลาที่เล่นเกม เล่นสิบชั่วโมง ก็เห็นกันอยู่สิบชั่วโมง จนจำขึ้นใจบางที ความคงที่ (Consistency) ในการใช้คำจึงมีความสำคัญมาก 
 
-ถ้าแปลดี ผู้เล่นจะแค่เห็นคำผ่านตาแว่บๆ ก็เชื่อมความหมายในหัวได้แล้ว
-
-ดังนั้นพยายามใช้คำเดิมๆไว้ก่อน หากเหตุผลใดก็ตาม เราต้องเปลื่ยนใช้คำอื่น เราสามารถมา search and replace ทีหลังได้ไม่ยาก
+ถ้าแปลดี ผู้เล่นจะแค่เห็นคำผ่านตาแว่บๆ ก็เชื่อมความหมายในหัวได้แล้ว ดังนั้นพยายามใช้คำเดิมๆไว้ก่อน
 
 Word                | Translation              | Alternative                    | Note
 --------------------|--------------------------|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -71,15 +68,17 @@ Clear               | เคลียร์                  |                  
 Colony              | อาณานิคม                 |                                |
 Colonist            | ชาวนิคม                  |                                | แปลเป็น `ชาวอาณานิคม` ออกจะยาวไป อ่านพลาดได้ในหลายๆกรณี
 Cryptosleep         | คริปโตสลีป               |                                |
+Container           | ภาชนะ                    | ที่บรรจุ                       |
 Deconstruct         | รื้อถอน                  | รื้อ                           |
 Designate           | บ่งชี้                   | เจาะจง, ระบุ                   | บางกรณีแปลใช้คำว่า `กำหนด` ก็ได้ แต่ระวังผู้เล่นจะสับสนกับคำแปลของ `Assign`
+Dialog              | หน้าต่าง                 |                                | **หมายถึง dialog ของ ui เท่านั้น** ส่วน dialog ที่แปลว่า `บทสนทนา` ก็แปลว่า `บทสนทนา`
 Draft               | เกณฑ์                    |                                |
 Drone               | โดรน                     |                                |
 Factions            | ฝักฝ่าย, ฝ่าย            |                                |
 Factor              | ปัจจัย                   |                                |
 Flagstone           | หินปูพื้น                | แผ่นหินปูพื้น                  |
 Forbid              | ห้าม                     | หวงห้าม                        |
-โurniture           | เฟอร์นิเจอร์             |                                | จริงๆภาษาไทยมีคำว่า `เครื่องเรือน`
+Furniture           | เฟอร์นิเจอร์             |                                | จริงๆภาษาไทยมีคำว่า `เครื่องเรือน`
 Generate            | สร้าง                    | ให้กำเนิด                      |
 Goodwill            | ไมตรีจิต                 |                                |
 History             | ประวัติศาสตร์            |                                | พิมพ์เต็มๆ เพราะคำว่า `ประวัติ` ใช้แปลคำ `record` ไปแล้ว
@@ -180,7 +179,7 @@ Plank  | ไม้แผ่น
 
 Metals   | Translation | Note
 ---------|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-Gold     | ทอง         |
+Gold     | ทอง, แร่ทอง |
 Plasteel | พลาสตีล     |
 Silver   | แร่เงิน     | ไม่ใช้คำว่า `เงิน` เพราะจะสับสนกับความหมายคำว่า `Money` / แม้ในเกมจะใช้ Silver เป็นหน่วยเงินด้วย แต่โดยคุณลักษณะตัวมันจริงๆ คือ `แร่เงิน` (explicit) ไม่ใช่ `เงิน` (implicit)
 Steel    | เหล็กกล้า   | ประเด็นคือคำ `เหล็ก` หมายถึง Steel, Iron ก็ได้ -- แต่คำ `เหล็กกล้า` หมายถึง Steel เท่านั้น
@@ -207,8 +206,6 @@ Parka  | เสื้อคลุม   |
 
 *(... รอเพิ่มรายละเอียด ยังแปลไปไม่ถึง ...)*
 
-## Ship
-
 Ship Parts         | Translation
 -------------------|------------------
 Cryptosleep casket | โลงคริปโตสลีป
@@ -230,11 +227,44 @@ Thrumbo       | ธรัมโบ
 Psychic drone | โดรนพลังจิต
 Mechanoid     | เมคานอยด์
 
+*(... รอเพิ่มรายละเอียด ยังแปลไปไม่ถึง ...)*
+
 Mechanoid type | Translation
 ---------------|------------
 Centipede      | ตะขาบกล
 Lancer         | แลนเซฮร์
 Scyther        | ไซเธอร์
+
+## Effects
+
+Effect     | Translation
+:----------|:-----------
+Stun       | มึนงง, มึน
+Blunt      | กระแทก
+Cut        | ฟัน
+Bite       | กัด
+Toxic Bite | เขี้ยวพิษ
+Crush      | บด
+Poke       | กระทุ้ง
+Scratch    | ข่วน
+Stab       | แทง
+Downed     | หมดสภาพ
+
+## Drugs
+
+คำที่มีในภาษาไทยจะแปลไทย นอกนั้นใช้ภาษาอังกฤษ 
+
+กำหนดใน `ChemicalDef`, `NeedDef`
+
+Drug       | Translation
+-----------|------------
+Alcohol    | แอลกอฮอล์
+ambrosia   | กระยาทิพย์
+Go-juice   | Go-juice
+Luciferium | Luciferium
+Psychite   | Psychite
+Smokeleaf  | Smokeleaf
+Wake-up    | Wake-up
 
 *(... รอเพิ่มรายละเอียด ยังแปลไปไม่ถึง ...)*
 
@@ -288,38 +318,6 @@ fourth toe    | นิ้วนางเท้า
 little toe    | นิ้วก้อยเท้า
 
 อื่นๆนอกจากนี้ ดูใน `BodyDef`, `BodyPartDef`, `BodyPartGroupDef`
-
-## Effects
-
-Effect     | Translation
-:----------|:-----------
-Stun       | มึนงง, มึน
-Blunt      | กระแทก
-Cut        | ฟัน
-Bite       | กัด
-Toxic Bite | เขี้ยวพิษ
-Crush      | บด
-Poke       | กระทุ้ง
-Scratch    | ข่วน
-Stab       | แทง
-
-## Drugs
-
-คำที่มีในภาษาไทยจะแปลไทย นอกนั้นใช้ภาษาอังกฤษ 
-
-กำหนดใน `ChemicalDef`, `NeedDef`
-
-Drug     | Translation
----------|------------
-Alcohol  | แอลกอฮอล์
-ambrosia | กระยาทิพย์
-Go-juice | Go-juice
-Luciferium | Luciferium
-Psychite | Psychite
-Smokeleaf | Smokeleaf
-Wake-up | Wake-up
-
-*(... รอเพิ่มรายละเอียด ยังแปลไปไม่ถึง ...)*
 
 ## Biomes
 
