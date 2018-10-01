@@ -39,6 +39,7 @@ to reduces ambiguity, mistake and improves translation overall.
 * https://rimworldgame.com/backstory
 * https://rimworldwiki.com/wiki/Main_Page
 * https://ludeon.com/forums/index.php?topic=43979.0
+- http://www.royin.go.th/dictionary/index.php
 - [พจนานุกรมคำใหม่ ฉบับราชบัณฑิตยสถาน](https://th.wiktionary.org/wiki/ดัชนี:พจนานุกรมคำใหม่_ฉบับราชบัณฑิตยสถาน/ก) - คำตลาด หมายถึงคำนิยมพูดปาก ที่ไม่มีในพจนานุกรม
 - [บอตแก้คำผิด ของวิกิพีเดีย](https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%B4%E0%B8%81%E0%B8%B4%E0%B8%9E%E0%B8%B5%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2:%E0%B8%9A%E0%B8%AD%E0%B8%95/%E0%B8%9A%E0%B8%AD%E0%B8%95%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%84%E0%B8%B3%E0%B8%9C%E0%B8%B4%E0%B8%94) - มีคำทับศัพท์ที่เขียนผิดบ่อย
 - [คำที่มักเขียนผิด ในภาษาไทย](https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%B3%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9C%E0%B8%B4%E0%B8%94)
@@ -106,7 +107,7 @@ Planetkiller Weapon | อาวุธทำลายล้างดาวเค�
 Psychic Drone       | โดรนพลังจิต              |                                |
 Quadrum             | Quadrum                  |                                | ไม่มีคำที่เหมาะสม *[[ขอความเห็น](https://ludeon.com/forums/index.php?topic=45589.0)]*
 Quest               | เควสท์                   |                                |
-Recreation          | สันทนาการ                | ผ่อนคลาย                       | `กิจกรรมสันทนาการ` ในประโยคที่ต้องการความสละสลวย แม้แปลแล้วยาวแต่อ่านเข้าใจง่ายกว่าในหลายๆครั้ง
+Recreation          | นันทนาการ                | ผ่อนคลาย                       | `กิจกรรมนันทนาการ` ในประโยคที่ต้องการความสละสลวย แม้แปลแล้วยาวแต่อ่านเข้าใจง่ายกว่าในหลายๆครั้ง
 Recruit             | ชักชวน                   | ดึงเข้าร่วม                    |
 Recue               | ช่วยเหลือ                |                                |
 Record              | ประวัติ                  |                                | มีอีกคำให้เลือกคือ `ระเบียน` ซึ่งค่อนข้างเฉพาะ ผมเห็นคำว่า `ระเบียน` ใช้ในบางสายงานเท่านั้น (เช่น ในโรงพยาบาล)
@@ -234,6 +235,11 @@ Mechanoid type | Translation
 Centipede      | ตะขาบกล
 Lancer         | แลนเซฮร์
 Scyther        | ไซเธอร์
+
+Implant  | Translation
+---------- | ------------
+Joywire    | จอยไวร์
+Painstopper | เพนสตอปเปอร์
 
 ## Effects
 
