@@ -19,29 +19,6 @@ Further paragraphs come after blank lines.
 ### A properly formed git commit subject line should always be able to complete the following sentence
 If applied, this commit will *\<your subject line here\>*
 
-### Example for a commit message
-```
-Add: new translates from game vN.X.Y
-
-Add: more in rulePack list
-
-Edit: confuse word when see in game
-
-Style: to proper word-wrap in game UI button
-
-Style: easily readout at glance
-
-Update: complete all def inject
-
-Fix: typos of word `Ball`
-
-Fix: keyed symbol {N} to {N_label}
-
-Docs: details in Readme
-
-Clean: for RimWorld version Y.X.N compatible
-```
-
 ### Formatting the Commit Message
 Each commit message consists of a **header**, a **body** and a **footer**.
 
@@ -103,6 +80,29 @@ Platform will automatically converts issue ids (e.g. #123) to links referring to
 …
 
 Fixes #123, #124
+```
+
+### Example for a commit message
+```
+Add: new translates from game vN.X.Y
+
+Add: more in rulePack list
+
+Edit: confuse word when see in game
+
+Style: to proper word-wrap in game UI button
+
+Style: easily readout at glance
+
+Update: complete all def inject
+
+Fix: typos of word `Ball`
+
+Fix: keyed symbol {N} to {N_label}
+
+Docs: details in Readme
+
+Clean: for RimWorld version Y.X.N compatible
 ```
 
 ### Great git commit message style
