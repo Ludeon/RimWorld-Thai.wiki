@@ -9,10 +9,10 @@ to reduces ambiguity, mistake and improves translation overall.
 - [Tech levels](#tech-levels)
 - [Materials](#materials)
 - [Items](#items)
-- [Pawn kinds](#pawn-kinds)
 - [Creatures](#creatures)
 - [Effects](#effects)
 - [Drugs](#drugs)
+- [Implants](#implants)
 - [Body parts](#body-parts)
 - [Biomes](#biomes)
 - [Events](#events)
@@ -36,9 +36,12 @@ to reduces ambiguity, mistake and improves translation overall.
 
 หรือหากไม่แน่ใจ มีข้อสงสัย คำถามใดๆ เปิด [Issue](https://github.com/Ludeon/RimWorld-Thai/issues) หรือโพสลง [กระทู้](https://ludeon.com/forums/index.php?topic=45589.0) ได้เลยครับ XD
 
+---------
+
 * https://rimworldgame.com/backstory
 * https://rimworldwiki.com/wiki/Main_Page
 * https://ludeon.com/forums/index.php?topic=43979.0
+- https://dict.longdo.com
 - http://www.royin.go.th/dictionary/index.php
 - [พจนานุกรมคำใหม่ ฉบับราชบัณฑิตยสถาน](https://th.wiktionary.org/wiki/ดัชนี:พจนานุกรมคำใหม่_ฉบับราชบัณฑิตยสถาน/ก) - คำตลาด หมายถึงคำนิยมพูดปาก ที่ไม่มีในพจนานุกรม
 - [บอตแก้คำผิด ของวิกิพีเดีย](https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%B4%E0%B8%81%E0%B8%B4%E0%B8%9E%E0%B8%B5%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2:%E0%B8%9A%E0%B8%AD%E0%B8%95/%E0%B8%9A%E0%B8%AD%E0%B8%95%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%84%E0%B8%B3%E0%B8%9C%E0%B8%B4%E0%B8%94) - มีคำทับศัพท์ที่เขียนผิดบ่อย
@@ -46,40 +49,46 @@ to reduces ambiguity, mistake and improves translation overall.
 
 ## General
 
-ในการแปลโปรแกรม ข้อความส่วนมากเป็นในส่วนติดต่อผู้ใช้ (User Interface) ซะเยอะ
+ในการแปลโปรแกรม ข้อความส่วนมากเป็นส่วนติดต่อผู้ใช้ (User Interface) ซะเยอะ
 
-หมายความว่าผู้เล่นจะเห็นคำนั้นไปตลอดเวลาที่เล่นเกม เล่นสิบชั่วโมง ก็เห็นกันอยู่สิบชั่วโมง จนจำขึ้นใจบางที ความคงที่ (Consistency) ในการใช้คำจึงมีความสำคัญมาก 
+หมายความว่าผู้เล่นจะเห็นคำนั้นไปตลอดเวลาที่เล่นเกม เล่นสิบชั่วโมงก็เห็นกันอยู่สิบชั่วโมง จนจำขึ้นใจบางที ความคงที่ (Consistency) ในการใช้คำจึงมีความสำคัญมาก 
 
 ถ้าแปลดี ผู้เล่นจะแค่เห็นคำผ่านตาแว่บๆ ก็เชื่อมความหมายในหัวได้แล้ว ดังนั้นพยายามใช้คำเดิมๆไว้ก่อน
 
 Word                | Translation              | Alternative                    | Note
 --------------------|--------------------------|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 Active              | ใช้งาน                   |                                |
+Allow               | อญุญาต                   |                                | ระวังเขียนผิด ไม่ใช่ `อญุญาติ`
 Area                | พื้นที่                  | บริเวณ                         |
-AI                  | เอไอ                     |                                | ใช้ทับศัพท์ ภาษาไทยมีคำว่า `ปัญญาประดิษฐ์` ซึ่งเป็นคำที่ยาวไปหน่อย
+AI                  | เอไอ                     | ปัญญาประดิษฐ์                  | ใช้ `เอไอ` ไว้ก่อน คำว่า `ปัญญาประดิษฐ์` ยาวไปหน่อย
 Ally                | พันธมิตร                 |                                |
+Artifact            | วัถุโบราณ                |                                |
 Apparel             | เสื้อผ้า                 | เครื่องแต่งกาย, เครื่องนุ่งห่ม |
 Assign              | กำหนด                    | มอบหมาย                        | แต่ควรใช้คำ `กำหนด` เสมอเท่าที่เป็นไปได้
+Base                | ฐาน                      | ค่าฐาน                         |
 Bill                | ใบสั่ง                   |                                |
 Biome               | ไบโอม                    |                                | คำนี้ใช้ทับศัพท์แพร่หลาย และเหมาะสมกับความหมายในเกม แต่หากในบริบทใดที่เหมาะก็ใช้คำ `ชีวนิเวศ` ได้เช่นกัน
 Blueprint           | พิมพ์เขียว               |                                |
 Bond                | ผูกพันธ์                 |                                |
+Camp                | แคมป์                    |                                |
 Caravan             | คาราวาน                  | กองคาราวาน                     |
 Clear               | เคลียร์                  |                                |
 Colony              | อาณานิคม                 |                                |
 Colonist            | ชาวนิคม                  |                                | แปลเป็น `ชาวอาณานิคม` ออกจะยาวไป อ่านพลาดได้ในหลายๆกรณี
-Cryptosleep         | คริปโตสลีป               |                                |
+Cryptosleep         | คริปโตสลีป               |                                | ศัพท์เฉพาะ
 Container           | ภาชนะ                    | ที่บรรจุ                       |
 Deconstruct         | รื้อถอน                  | รื้อ                           |
-Designate           | บ่งชี้                   | เจาะจง, ระบุ                   | บางกรณีแปลใช้คำว่า `กำหนด` ก็ได้ แต่ระวังผู้เล่นจะสับสนกับคำแปลของ `Assign`
+Designate           | บ่งชี้                   | เจาะจง, ระบุ                   | อย่าใช้คำว่า `กำหนด` เพราะผู้เล่นจะสับสนกับคำแปลของ `Assign`
+Disable             | ปิดใช้                   |                                |
 Dialog              | หน้าต่าง                 |                                | **หมายถึง dialog ของ ui เท่านั้น** ส่วน dialog ที่แปลว่า `บทสนทนา` ก็แปลว่า `บทสนทนา`
 Draft               | เกณฑ์                    |                                |
 Drone               | โดรน                     |                                |
-Factions            | ฝักฝ่าย, ฝ่าย            |                                |
+Enable              | เปิดใช้                  |                                |
+Factions            | ฝ่าย                     | ฝักฝ่าย                        |
 Factor              | ปัจจัย                   |                                |
 Flagstone           | หินปูพื้น                | แผ่นหินปูพื้น                  |
 Forbid              | ห้าม                     | หวงห้าม                        |
-Furniture           | เฟอร์นิเจอร์             |                                | จริงๆภาษาไทยมีคำว่า `เครื่องเรือน`
+Furniture           | เฟอร์นิเจอร์             |                                | จริงๆภาษาไทยมีคำว่า `เครื่องเรือน` แต่ไม่ได้เอามาใช้
 Generate            | สร้าง                    | ให้กำเนิด                      |
 Goodwill            | ไมตรีจิต                 |                                |
 History             | ประวัติศาสตร์            |                                | พิมพ์เต็มๆ เพราะคำว่า `ประวัติ` ใช้แปลคำ `record` ไปแล้ว
@@ -89,30 +98,33 @@ Hostile             | ปรปักษ์                  | ศัตรู  
 Inactive            | ไม่ใช้งาน                |                                |
 Interaction spot    | จุดโต้ตอบ                |                                |
 Item                | ไอเท็ม                   |                                | ทับศัพท์ แม้เป็นคำนามทั่วไป แต่ในวงการเกมผู้เล่นชาวไทยคุ้นเคยคำนี้ และใช้จนกลายเป็นภาษาไทย(คำยืม)ไปแล้ว **แต่หากบริบทเหมาะสมสามารถใช้ `ของ` หรือ `สิ่งของ` ได้ตามสมควร**
-Learning Helper     | ผู้ช่วยฝึกหัด            | ผู้ช่วยฝึกหัดเล่น              |
+Learning Helper     | ตัวช่วยฝึกหัด            | ตัวช่วยฝึกเล่น                 |
 Level               | ระดับ                    | เลเวล                          |
 Log                 | บันทึก                   |                                | (Log ที่เป็นการ logging ข้อมูลต่างๆ ไม่ใช่หมายถึง Log ที่แปลว่า ไม้ซุง)
 Material            | วัสดุ                    |                                |
 Mental Break        | สติแตก                   |                                |
-Mental state        | สภาพจิต                  |                                |
+Mental state        | สภาพจิตใจ                |                                |
 Misc                | เบ็ดเตล็ด                |                                |
 Mods                | Mods                     |                                | หรือจะทับศัพท์ว่า `ม็อด` ไปเลย?? *[[ขอความเห็น](https://ludeon.com/forums/index.php?topic=45589.0)]*
-Multiplier          | ทวีคูณ                   | ตัวคูณ                         |
+Multiplier          | คูณ                      | ทวีคูณ, ตัวคูณ                 | การแปลประโยคที่มีคำนี้ต้องใช้ศาสตร์ในการเรียงคำหน่อยเด้อ ถ้านึกไม่ออกจริงๆก็ยัด `ตัวคูณ` ไปแล้วกัน
 Note                | โน้ต                     |                                | อย่าใช้คำ `บันทึก` มันจะไปงงกับคำแปล `Log`
 Offset              | หักล้าง                  | บวกลบ                          |
 Object              | วัตถุ                    |                                |
 Passion             | Passion                  |                                | ภาษาไทยมีคำว่า `หลงใหล` แต่คิดว่าไม่เหมาะ จึงไม่แปล
+Precious minerals   | แร่ธาตุมีค่า             |                                |
 Planetkiller        | ทำลายดาวเคราะห์          |                                |
 Planetkiller Weapon | อาวุธทำลายล้างดาวเคราะห์ |                                |
 Psychic Drone       | โดรนพลังจิต              |                                |
 Quadrum             | Quadrum                  |                                | ไม่มีคำที่เหมาะสม *[[ขอความเห็น](https://ludeon.com/forums/index.php?topic=45589.0)]*
-Quest               | เควสท์                   |                                |
-Recreation          | นันทนาการ                | ผ่อนคลาย                       | `กิจกรรมนันทนาการ` ในประโยคที่ต้องการความสละสลวย แม้แปลแล้วยาวแต่อ่านเข้าใจง่ายกว่าในหลายๆครั้ง
+Quest               | ภารกิจ                   |                                |
+Raw Material        | วัตถุดิบ                 |                                |
+Raw Resource        | ทรัพยากรดิบ              |                                |
+Recreation          | นันทนาการ                | ผ่อนคลาย                       | `กิจกรรมนันทนาการ` ในประโยคที่ต้องการความสละสลวย อย่าใช้ `สันทนาการ`
 Recruit             | ชักชวน                   | ดึงเข้าร่วม                    |
-Recue               | ช่วยเหลือ                |                                |
-Record              | ประวัติ                  |                                | มีอีกคำให้เลือกคือ `ระเบียน` ซึ่งค่อนข้างเฉพาะ ผมเห็นคำว่า `ระเบียน` ใช้ในบางสายงานเท่านั้น (เช่น ในโรงพยาบาล)
+Recue               | ช่วยเหลือ                | ช่วยชีวิต                      |
+Record              | ประวัติ                  |                                |
 Region              | ภูมิภาค                  |                                |
-Restrict            | จำกัด                    | ควบคุม                         |
+Restrict            | ควบคุม                   | จำกัด                          |
 Resource            | ทรัพยากร                 |                                |
 Save Game           | เซฟเกม                   | เซฟ                            | ไม่ใช้คำว่า `บันทึก` เพราะจะไปสับสนกับคำแปลของ `Log`
 Scenario            | โครงเรื่อง               |                                | [อธิบายเพิ่มเติม ในหัวข้อด้านล่าง](#scenario)
@@ -127,7 +139,7 @@ Storyteller         | ผู้ดำเนินเรื่อง          |  
 Tend, Tending       | รักษา                    | ดูแลรักษา                      |
 Toggle              | สลับ, เปิด-ปิด           |                                | แล้วแต่คำไหนอ่านในประโยคแล้วเข้าใจง่ายกว่า เวลาใช้ `เปิด-ปิด` ตามคั่นด้วยเว้นวรรคหรือคำเชื่อม จะทำให้อ่านง่ายขึ้น ตัวอย่าง "เปิด-ปิดให้ยิงปืนได้ทุกเมื่อตามใจ" หรือ "เปิด-ปิด สวิตช์ไฟ" เป็นต้น
 Title               | บรรดาศักดิ์              |                                |
-Tile                | กระเบื้อง                |                                |
+Tile                | กระเบื้อง                | Tile                           | **แต่คำว่า `tile` ใน world map ไม่ได้แปล** ผมไม่แน่ใจจะใช้คำไหนดี
 Terrain             | ภูมิประเทศ               | ผืนดิน                         |
 Trainability        | ศักยภาพการฝึก            |                                | หรือแปลยาวๆ เช่น `ศักยภาพในการฝึกฝน`, `ศักยภาพเมื่อฝึกฝน`
 Traveler            | นักเดินทาง               |                                |
@@ -161,15 +173,15 @@ Transport Pods | กระสวยขนส่ง    |
 
 อยู่ใน [`Enums.xml`](https://github.com/Ludeon/RimWorld-Thai/blob/master/Keyed/Enums.xml)
 
-Words      | Translation   | Note
------------|---------------|------------------------------------------------------------------------------------------------------------------------------
-Animal     | ยุคสัตว์      |
-Neolithic  | ยุคหินใหม่    | [อ้างอิง](http://waywarddogs.com/%e0%b8%a2%e0%b8%b8%e0%b8%84%e0%b8%ab%e0%b8%b4%e0%b8%99%e0%b9%83%e0%b8%ab%e0%b8%a1%e0%b9%88/)
-Medieval   | ยุคสมัยกลาง   |
-Industrial | ยุคอุตสาหกรรม |
-Spacer     | ยุคอวกาศ      |
-Ultratech  | อัลตร้า       | *[[ขอความเห็น](https://ludeon.com/forums/index.php?topic=45589.0)]*
-Archotech  | Archotech     | *[[ขอความเห็น](https://ludeon.com/forums/index.php?topic=45589.0)]*
+Tech levels | Translation   | Note
+------------|---------------|------------------------------------------------------------------------------------------------------------------------------
+Animal      | ยุคสัตว์      |
+Neolithic   | ยุคหินใหม่    | [อ้างอิง](http://waywarddogs.com/%e0%b8%a2%e0%b8%b8%e0%b8%84%e0%b8%ab%e0%b8%b4%e0%b8%99%e0%b9%83%e0%b8%ab%e0%b8%a1%e0%b9%88/)
+Medieval    | ยุคสมัยกลาง   |
+Industrial  | ยุคอุตสาหกรรม |
+Spacer      | ยุคอวกาศ      |
+Ultratech   | อัลตร้า       | *[[ขอความเห็น](https://ludeon.com/forums/index.php?topic=45589.0)]*
+Archotech   | Archotech     | *[[ขอความเห็น](https://ludeon.com/forums/index.php?topic=45589.0)]*
 
 ## Materials
 
@@ -201,9 +213,12 @@ Concrete | คอนกรีต
 
 ## Items
 
-Things | Translation | Note
--------|-------------|-----
-Parka  | เสื้อคลุม   |
+Things               | Translation     | Note
+---------------------|-----------------|-----
+Chunk                | ชิ้นส่วน        |
+Components           | คอมโพเน้นท์     |
+Parka                | เสื้อคลุม       |
+Orbital Trade Beacon | เทรดบีคอนวงโคจร |
 
 *(... รอเพิ่มรายละเอียด ยังแปลไปไม่ถึง ...)*
 
@@ -216,30 +231,18 @@ Engine             | เครื่องยนต์
 Reactor            | เตาปฏิกรณ์
 Sensor Cluster     | เซนเซอร์คลัสเตอร์
 
-## Pawn kinds
-
-ดูใน `PawnKindDef`
-
 ## Creatures
 
-Creature      | Translation
---------------|------------
-Thrumbo       | ธรัมโบ
-Psychic drone | โดรนพลังจิต
-Mechanoid     | เมคานอยด์
-
-*(... รอเพิ่มรายละเอียด ยังแปลไปไม่ถึง ...)*
+Creature  | Translation
+----------|------------
+Thrumbo   | ธรัมโบ
+Mechanoid | เมคานอยด์
 
 Mechanoid type | Translation
 ---------------|------------
 Centipede      | ตะขาบกล
 Lancer         | แลนเซฮร์
 Scyther        | ไซเธอร์
-
-Implant  | Translation
----------- | ------------
-Joywire    | จอยไวร์
-Painstopper | เพนสตอปเปอร์
 
 ## Effects
 
@@ -258,21 +261,36 @@ Downed     | หมดสภาพ
 
 ## Drugs
 
-คำที่มีในภาษาไทยจะแปลไทย นอกนั้นใช้ภาษาอังกฤษ 
+ตอนนี้คำที่มีในภาษาไทยจะแปลไทย นอกนั้นใช้ภาษาอังกฤษไปก่อน
 
-กำหนดใน `ChemicalDef`, `NeedDef`
+เอาจริงๆผมก็ไม่รู้จะแปลยังไง ไม่ค่อยจะเข้าใจเรื่องยาเท่าไหร่
 
-Drug       | Translation
+กำหนดใน `ChemicalDef`, `NeedDef`, `ThingDef`
+
+Chemical   | Translation
 -----------|------------
 Alcohol    | แอลกอฮอล์
-ambrosia   | กระยาทิพย์
+Ambrosia   | กระยาทิพย์
 Go-juice   | Go-juice
 Luciferium | Luciferium
 Psychite   | Psychite
 Smokeleaf  | Smokeleaf
 Wake-up    | Wake-up
 
-*(... รอเพิ่มรายละเอียด ยังแปลไปไม่ถึง ...)*
+Drug           | Translation
+---------------|----------------
+Penoxycyline   | Penoxycyline
+Psychite tea   | ชา Psychite
+Flake          | Flake
+Yayo           | Yayo
+Smokeleaf join | ยาสูบ Smokeleaf
+
+## Implants
+
+Implant     | Translation
+------------|-------------
+Joywire     | จอยไวร์
+Painstopper | เพนสตอปเปอร์
 
 ## Body parts
 
@@ -287,8 +305,6 @@ Wake-up    | Wake-up
 Part          | Translation
 --------------|-------------
 head          | หัว
-brain         | สมอง
-skull         | กระโหลก
 ear           | หู
 eye           | ตา
 nose          | จมูก
@@ -322,6 +338,14 @@ second toe    | นิ้วชี้เท้า
 third toe     | นิ้วกลางเท้า
 fourth toe    | นิ้วนางเท้า
 little toe    | นิ้วก้อยเท้า
+brain         | สมอง
+skull         | กระโหลก
+heart         | หัวใจ
+lung          | ปอด
+liver         | ตับ
+kidney        | ไต
+stomach       | กระเพาะ
+
 
 อื่นๆนอกจากนี้ ดูใน `BodyDef`, `BodyPartDef`, `BodyPartGroupDef`
 
