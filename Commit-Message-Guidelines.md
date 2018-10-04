@@ -45,6 +45,8 @@ Clean: for RimWorld version Y.X.N compatible
 ### Formatting the Commit Message
 Each commit message consists of a **header**, a **body** and a **footer**.
 
+In this format, *<subject line>* is **header**
+
 The **header** has a special format that includes: a **type** and a **subject**:
 
 ```
