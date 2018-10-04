@@ -16,13 +16,11 @@ Further paragraphs come after blank lines.
   single space. Use a hanging indent.
 ```
 
-### A properly formed git commit subject line should always be able to complete the following sentence
-If applied, this commit will *\<your subject line here\>*
+### A properly formed git commit, header line should always be able to complete the following sentence
+If applied, this commit will *\<your header line here\>*
 
 ### Formatting the Commit Message
 Each commit message consists of a **header**, a **body** and a **footer**.
-
-In this format, *\<subject line\>* is **header**
 
 The **header** has a special format that includes: a **type** and a **subject**:
 
@@ -34,16 +32,7 @@ The **header** has a special format that includes: a **type** and a **subject**:
 <footer>
 ```
 
-The **header** is mandatory.
-
-#### Revert
-If the commit reverts a previous commit, it should begin with `Revert: `, followed by the header
-of the reverted commit.
-
-In the body it should say: `This reverts commit <hash>.`, where the hash is the SHA of the commit
-being reverted.
-
-A commit with this format is automatically created by the `git revert` command.
+The **header** line is mandatory.
 
 #### Type
 Capitalize first letter.
@@ -51,12 +40,12 @@ Capitalize first letter.
 Must be one of the following:
 
 * __Add__ -- new translation which mostly replace `TODO`
-* __Edit__ -- change exist translations, to better or more correct one
-* __Update__ -- Add + Edit
-* __Fix__ -- typos, [formatting keyed](https://ludeon.com/forums/index.php?topic=43979.0), etc. that NOT change meaning of translations
-* __Style__ -- change for better render game UI (white-space, new-line, word style, positioning)
+* __Edit__ -- change exist translation to better or more correct one
+* __Update__ -- when combine *Add* + *Edit* types
+* __Fix__ -- typos, [formatting keyed](https://ludeon.com/forums/index.php?topic=43979.0), etc - that will NOT change meaning of translations
+* __Style__ -- change for better render in game (white-space, new-line, word style, word positioning)
 * __Docs__ -- documentation only changes
-* __Clean__ -- specially for when after game updated, run In-Game Cleaner tool and fixed game-breaking changes
+* __Clean__ -- specific for commits when after game update > run the In-Game Cleaner tool > fixed game-breaking changes
 
 #### Subject
 The subject contains succinct description of the change:
@@ -81,6 +70,15 @@ Platform will automatically converts issue ids (e.g. #123) to links referring to
 
 Fixes #123, #124
 ```
+
+### Revert
+If the commit reverts a previous commit, it should begin with `Revert: `, followed by the header
+of the reverted commit.
+
+In the body it should say: `This reverts commit <hash>.`, where the hash is the SHA of the commit
+being reverted.
+
+A commit with this format is automatically created by the `git revert` command.
 
 ### Example for a commit message
 ```
