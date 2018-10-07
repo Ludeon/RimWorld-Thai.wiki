@@ -5,23 +5,6 @@ to reduces ambiguity, mistake and improves translation overall.
 
 ---------
 
-- [General](#general)
-- [Tech levels](#tech-levels)
-- [Materials](#materials)
-- [Items](#items)
-- [Creatures](#creatures)
-- [Effects](#effects)
-- [Drugs](#drugs)
-- [Implants](#implants)
-- [Body parts](#body-parts)
-- [Biomes](#biomes)
-- [Events](#events)
-- [Scenario](#scenario)
-- [Quadrums](#quadrums)
-- [Credits](#credits)
-
----------
-
 รวมคำแปลของคำต่างๆที่เจอในเกม เพื่อเป็นหลักเวลาแปล ให้สม่ำเสมอ เข้าใจตรงกัน
 
 **นี่เป็นแค่ไกด์ไลน์**
@@ -36,7 +19,7 @@ to reduces ambiguity, mistake and improves translation overall.
 
 หรือหากไม่แน่ใจ มีข้อสงสัย คำถามใดๆ เปิด [Issue](https://github.com/Ludeon/RimWorld-Thai/issues) หรือโพสลง [กระทู้](https://ludeon.com/forums/index.php?topic=45589.0) ได้เลยครับ XD
 
----------
+## Useful links <!-- omit in toc -->
 
 * https://rimworldgame.com/backstory
 * https://rimworldwiki.com/wiki/Main_Page
@@ -47,6 +30,24 @@ to reduces ambiguity, mistake and improves translation overall.
 - [พจนานุกรมคำใหม่ ฉบับราชบัณฑิตยสถาน](https://th.wiktionary.org/wiki/ดัชนี:พจนานุกรมคำใหม่_ฉบับราชบัณฑิตยสถาน/ก) - คำตลาด หมายถึงคำนิยมพูดปาก ที่ไม่มีในพจนานุกรม
 - [บอตแก้คำผิด ของวิกิพีเดีย](https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%B4%E0%B8%81%E0%B8%B4%E0%B8%9E%E0%B8%B5%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2:%E0%B8%9A%E0%B8%AD%E0%B8%95/%E0%B8%9A%E0%B8%AD%E0%B8%95%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%84%E0%B8%B3%E0%B8%9C%E0%B8%B4%E0%B8%94) - มีคำทับศัพท์ที่เขียนผิดบ่อย
 - [คำที่มักเขียนผิด ในภาษาไทย](https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%B3%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9C%E0%B8%B4%E0%B8%94)
+
+## Table of Contents <!-- omit in toc -->
+- [General](#general)
+- [Materials](#materials)
+- [Tech levels](#tech-levels)
+- [Items](#items)
+    - [Ship](#ship)
+    - [Drugs](#drugs)
+- [Effects](#effects)
+- [Creatures](#creatures)
+    - [Mechanoid types](#mechanoid-types)
+    - [Implants](#implants)
+    - [Body parts](#body-parts)
+- [Biomes](#biomes)
+- [Game Conditions](#game-conditions)
+- [Scenario](#scenario)
+- [Quadrums](#quadrums)
+- [Credits](#credits)
 
 ## General
 
@@ -64,6 +65,7 @@ Area                | พื้นที่                  | บริเว�
 AI                  | เอไอ                     | ปัญญาประดิษฐ์                  | ใช้ `เอไอ` ไว้ก่อน คำว่า `ปัญญาประดิษฐ์` ยาวไปหน่อย
 Ally                | พันธมิตร                 |                                |
 Artifact            | วัถุโบราณ                |                                |
+Arrest              | จับกุม                   |                                |
 Apparel             | เสื้อผ้า                 | เครื่องแต่งกาย, เครื่องนุ่งห่ม |
 Assign              | กำหนด                    | มอบหมาย                        | แต่ควรใช้คำ `กำหนด` เสมอเท่าที่เป็นไปได้
 Base                | ฐาน                      | ค่าฐาน                         |
@@ -71,8 +73,10 @@ Bill                | ใบสั่ง                   |                    
 Biome               | ไบโอม                    |                                | คำนี้ใช้ทับศัพท์แพร่หลาย และเหมาะสมกับความหมายในเกม แต่หากในบริบทใดที่เหมาะก็ใช้คำ `ชีวนิเวศ` ได้เช่นกัน
 Blueprint           | พิมพ์เขียว               |                                |
 Bond                | ผูกพันธ์                 |                                |
+Body part           | อวัยวะ                   |                                |
 Camp                | แคมป์                    | ค่าย                           |
 Caravan             | คาราวาน                  | กองคาราวาน                     |
+Capture             | จับตัว                   |                                |
 Clear               | เคลียร์                  |                                |
 Colony              | อาณานิคม                 |                                |
 Colonist            | ชาวนิคม                  |                                | แปลเป็น `ชาวอาณานิคม` ออกจะยาวไป อ่านพลาดได้ในหลายๆกรณี
@@ -85,14 +89,17 @@ Dialog              | หน้าต่าง                 |                
 Draft               | เกณฑ์                    |                                |
 Drone               | โดรน                     |                                |
 Enable              | เปิดใช้                  |                                |
+Equip               | ใช้งาน                   | สวมใส่                         |
 Factions            | ฝ่าย                     | ฝักฝ่าย                        |
 Factor              | ปัจจัย                   |                                |
 Flagstone           | หินปูพื้น                | แผ่นหินปูพื้น                  |
 Forbid              | ห้าม                     | หวงห้าม                        |
+Form caravan        | ตั้งคาราวาน              | ตั้งกองคาราวาน                 |
 Friendly            | มิตร                     |                                |
 Furniture           | เฟอร์นิเจอร์             |                                | จริงๆภาษาไทยมีคำว่า `เครื่องเรือน` แต่ไม่ได้เอามาใช้
 Generate            | สร้าง                    | ให้กำเนิด                      |
 Goodwill            | ไมตรีจิต                 |                                |
+Health Condition    | สภาพร่างกาย              |                                |
 History             | ประวัติศาสตร์            |                                | พิมพ์เต็มๆ เพราะคำว่า `ประวัติ` ใช้แปลคำ `record` ไปแล้ว
 Hit points          | HP                       |                                | ใครมีคำแปลดีกว่านี้ช่วยที *[[ขอความเห็น](https://ludeon.com/forums/index.php?topic=45589.0)]*
 Humanoid            | ฮิวแมนนอยด์              | รูปร่างมนุษย์                  | ดูบริบทของประโยคเป็นหลักเลย
@@ -113,6 +120,7 @@ Note                | โน้ต                     |                        
 Offset              | หักล้าง                  | บวกลบ                          |
 Object              | วัตถุ                    |                                |
 Passion             | Passion                  |                                | ภาษาไทยมีคำว่า `หลงใหล` แต่คิดว่าไม่เหมาะ จึงไม่แปล
+Party               | ปาตี้                    |                                |
 Precious minerals   | แร่ธาตุมีค่า             |                                |
 Planetkiller        | ทำลายดาวเคราะห์          |                                |
 Planetkiller Weapon | อาวุธทำลายล้างดาวเคราะห์ |                                |
@@ -125,6 +133,7 @@ Recreation          | นันทนาการ                | ผ่อน�
 Recruit             | ชักชวน                   | ดึงเข้าร่วม                    |
 Recue               | ช่วยเหลือ                | ช่วยชีวิต                      |
 Record              | ประวัติ                  |                                |
+Reform caravan      | จัดกองคาราวาน            | จัดคาราวาน                     |
 Region              | ภูมิภาค                  |                                |
 Restrict            | ควบคุม                   | จำกัด                          |
 Resource            | ทรัพยากร                 |                                |
@@ -163,29 +172,19 @@ Trade    | แลกเปลื่ยน  | ซื้อขาย, ค้าข
 Trader   | พ่อค้า      | พณิช
 Merchant | พ่อค้า      | วาณิช
 
-
-Pod Type       | Translation    | Note
----------------|----------------|-----------------------------------------------
-Pods           | กระสวย         | คำว่า `Pod` นี้ หมายถึงยานเล็กๆใช้ในการเดินทาง
-Escape Pods    | กระสวยหลบหนี   |
-Drop Pods      | กระสวยทิ้งดิ่ง |
-Transport Pods | กระสวยขนส่ง    |
-
-## Tech levels
-
-อยู่ใน [`Enums.xml`](../blob/master/Keyed/Enums.xml)
-
-Tech levels | Translation   | Note
-------------|---------------|------------------------------------------------------------------------------------------------------------------------------
-Animal      | ยุคสัตว์      |
-Neolithic   | ยุคหินใหม่    | [อ้างอิง](http://waywarddogs.com/%e0%b8%a2%e0%b8%b8%e0%b8%84%e0%b8%ab%e0%b8%b4%e0%b8%99%e0%b9%83%e0%b8%ab%e0%b8%a1%e0%b9%88/)
-Medieval    | ยุคสมัยกลาง   |
-Industrial  | ยุคอุตสาหกรรม |
-Spacer      | ยุคอวกาศ      |
-Ultratech   | อัลตร้า       | *[[ขอความเห็น](https://ludeon.com/forums/index.php?topic=45589.0)]*
-Archotech   | Archotech     | *[[ขอความเห็น](https://ludeon.com/forums/index.php?topic=45589.0)]*
+Pod Type       | Translation        | Note
+---------------|--------------------|-----------------------------------------------
+Pods           | กระสวย             | คำว่า `Pod` นี้ หมายถึงยานเล็กๆใช้ในการเดินทาง
+Escape Pods    | กระสวยหลบหนี       |
+Drop Pods      | กระสวยทิ้งดิ่ง     |
+Transport Pods | กระสวยขนส่ง        |
+Pod Launcher   | เครื่องปล่อยกระสวย |
 
 ## Materials
+
+General Material | Translation
+-----------------|------------
+Concrete         | คอนกรีต
 
 Lumber | Translation
 -------|------------
@@ -209,65 +208,70 @@ Sandstone | หินทราย
 Slate     | หินชนวน
 Jade      | หินหยก
 
-Material | Translation
----------|------------
-Concrete | คอนกรีต
+## Tech levels
+
+อยู่ใน [`Enums.xml`](../blob/master/Keyed/Enums.xml)
+
+Tech levels | Translation   | Note
+------------|---------------|------------------------------------------------------------------------------------------------------------------------------
+Animal      | ยุคสัตว์      |
+Neolithic   | ยุคหินใหม่    | [อ้างอิง](http://waywarddogs.com/%e0%b8%a2%e0%b8%b8%e0%b8%84%e0%b8%ab%e0%b8%b4%e0%b8%99%e0%b9%83%e0%b8%ab%e0%b8%a1%e0%b9%88/)
+Medieval    | ยุคสมัยกลาง   |
+Industrial  | ยุคอุตสาหกรรม |
+Spacer      | ยุคอวกาศ      |
+Ultratech   | อัลตร้า       | *[[ขอความเห็น](https://ludeon.com/forums/index.php?topic=45589.0)]*
+Archotech   | Archotech     | *[[ขอความเห็น](https://ludeon.com/forums/index.php?topic=45589.0)]*
 
 ## Items
 
 Things               | Translation     | Note
 ---------------------|-----------------|-----
-AI Core              | แก่นเอไอ        |
 Chunk                | ชิ้นส่วน        |
 Components           | คอมโพเน้นท์     |
 Parka                | เสื้อคลุม       |
 Orbital Trade Beacon | เทรดบีคอนวงโคจร |
+Comms Console        | คอนโซลสื่อสาร   |
 
 *(... รอเพิ่มรายละเอียด ยังแปลไปไม่ถึง ...)*
 
+### Ship
+
 Ship Parts         | Translation
 -------------------|------------------
+AI Core            | แก่นเอไอ
+Computer Core      | แกนคอมพิวเตอร์
 Cryptosleep casket | โลงคริปโตสลีป
 Structural Beam    | คานโครงสร้าง
-Computer Core      | แกนคอมพิวเตอร์
 Engine             | เครื่องยนต์
 Reactor            | เตาปฏิกรณ์
 Sensor Cluster     | เซนเซอร์คลัสเตอร์
 
-## Creatures
+### Drugs
 
-ไม่ได้เอามาลงตารางหมด อื่นๆให้อ้างอิงจากใน `PawnKindDef`, `ThingDef/Races_*`
+ตอนนี้คำที่มีในภาษาไทยจะแปลไทย นอกนั้นใช้ภาษาอังกฤษไปก่อน
 
-สำหรับสัตว์ประเภทต่างๆหากไม่รู้จักลอง search google ดูครับ ส่วนมากมีในโลกจริง เว้นบางอย่างมีเฉพาะในเกม (เช่น บูมมาลูบ, สเปลโลเพด, ธรัมโบม, ฯลฯ)
+เอาจริงๆผมก็ไม่รู้จะแปลยังไง ไม่ค่อยจะเข้าใจเรื่องยาเท่าไหร่
 
-Creature           | Translation             | Note
--------------------|-------------------------|----------------------------------------------------------------
-Alpaca             | อัลปากา                 |
-Alphabeaver        | อัลฟ่าบีเวอร์           |
-Thrumbo            | ธรัมโบ                  |
-Mechanoid          | เมคานอยด์               |
-Warg               | วาร์ก                   |
-Boomalope          | บูมมาลูบ                |
-Spelopede          | สเปลโลเพด               |
-Muffalo            | มัฟฟาโล่                |
-Megasloth          | สลอธยักษ์               |
-Gazelle            | กาเซลล์                 |
-Dromedary          | อูฐหนอกเดียว            |
-Caribou            | กวางแคริบู              | คนไทยรู้จักในชื่อ กวางแรนเดียร์ นั่นเอง
-ฺBoomrat            | บูมแรท                  | ใช้ทับศัพท์ไป แต่มาคิดดูอีกทีเรียก `หนูระเบิด` ก็เข้าท่าไม่น้อย
-Husky              | หมาฮัสกี้                  |
-Labrador Retriever | หมาลาบราดอร์ รีทรีฟเวอร์   |
-Yorkshire Terrier  | หมายอร์กเชียร์ เทอร์เรียร์ |
-Cassowary          | นกแคสโซแวรี             |
-Emu                | นกอีมู                  |
-Ostrich            | นกกระจอกเทศ             |
-Cougar             | เสือคูการ์              |
+กำหนดใน `ChemicalDef`, `NeedDef`, `ThingDef`
 
-Mechanoid type | Translation
----------------|------------
-Centipede      | ตะขาบกล
-Lancer         | แลนเซอร์
-Scyther        | ไซเธอร์
+Drug            | Translation
+----------------|----------------
+Beer            | เบียร์
+Smokeleaf joint | ยาสูบ Smokeleaf
+Psychite tea    | ชา Psychite
+Ambrosia        | กระยาทิพย์
+Luciferium      | Luciferium
+Penoxycyline    | Penoxycyline
+Psychite        | Psychite
+Go-juice        | Go-juice
+Flake           | Flake
+Wake-up         | Wake-up
+Yayo            | Yayo
+
+Chemical  | Translation
+----------|------------
+Alcohol   | แอลกอฮอล์
+Smokeleaf | Smokeleaf
 
 ## Effects
 
@@ -284,95 +288,58 @@ Scratch    | ข่วน
 Stab       | แทง
 Downed     | หมดสภาพ
 
-## Drugs
+## Creatures
 
-ตอนนี้คำที่มีในภาษาไทยจะแปลไทย นอกนั้นใช้ภาษาอังกฤษไปก่อน
+ไม่ได้เอามาลงตารางหมด อื่นๆให้อ้างอิงจากใน `PawnKindDef`, `ThingDef/Races_*`
 
-เอาจริงๆผมก็ไม่รู้จะแปลยังไง ไม่ค่อยจะเข้าใจเรื่องยาเท่าไหร่
+สำหรับสัตว์ประเภทต่างๆหากไม่รู้จักลอง search google ดูครับ ส่วนมากมีในโลกจริง เว้นบางอย่างมีเฉพาะในเกม (เช่น บูมมาลูบ, สเปลโลเพด, ธรัมโบม, ฯลฯ)
 
-กำหนดใน `ChemicalDef`, `NeedDef`, `ThingDef`
+Creature           | Translation                | Note
+-------------------|----------------------------|----------------------------------------------------------------
+Alpaca             | อัลปากา                    |
+Alphabeaver        | อัลฟ่าบีเวอร์              |
+Thrumbo            | ธรัมโบ                     |
+Mechanoid          | เมคานอยด์                  |
+Warg               | วาร์ก                      |
+Boomalope          | บูมมาลูบ                   |
+Spelopede          | สเปลโลเพด                  |
+Muffalo            | มัฟฟาโล่                   |
+Megasloth          | สลอธยักษ์                  |
+Gazelle            | กาเซลล์                    |
+Dromedary          | อูฐหนอกเดียว               |
+Caribou            | กวางแคริบู                 | คนไทยรู้จักในชื่อกวางแรนเดียร์
+Boomrat            | บูมแรท                     | ใช้ทับศัพท์ไป แต่มาคิดดูอีกทีเรียก `หนูระเบิด` ก็เข้าท่าไม่น้อย
+Husky              | หมาฮัสกี้                  |
+Labrador Retriever | หมาลาบราดอร์ รีทรีฟเวอร์   |
+Yorkshire Terrier  | หมายอร์กเชียร์ เทอร์เรียร์ |
+Cassowary          | นกแคสโซแวรี                |
+Emu                | นกอีมู                     |
+Cougar             | เสือคูการ์                 |
 
-Chemical   | Translation
------------|------------
-Alcohol    | แอลกอฮอล์
-Ambrosia   | กระยาทิพย์
-Go-juice   | Go-juice
-Luciferium | Luciferium
-Psychite   | Psychite
-Smokeleaf  | Smokeleaf
-Wake-up    | Wake-up
+### Mechanoid types
 
-Drug           | Translation
----------------|----------------
-Penoxycyline   | Penoxycyline
-Psychite tea   | ชา Psychite
-Flake          | Flake
-Yayo           | Yayo
-Smokeleaf join | ยาสูบ Smokeleaf
+Mechanoid | Translation
+----------|------------
+Centipede | ตะขาบกล
+Lancer    | แลนเซอร์
+Scyther   | ไซเธอร์
 
-## Implants
+### Implants
 
 Implant     | Translation
 ------------|-------------
 Joywire     | จอยไวร์
 Painstopper | เพนสตอปเปอร์
 
-## Body parts
+### Body parts
 
 ส่วนที่หมายถึง`กระดูก` เช่น `กระดูกสันหลัง`, `กระดูกไหปลาร้า` เป็นต้น จะแปลโดยตัดคำว่า `กระดูก` ออก
 
 ซึ่งในภาษาไทย แม้ตัดคำ `กระดูก` ออกแล้ว ความหมายก็ยังเข้าใจได้ดังเดิม 
 
-(ร่างกายมี `สันหลัง` อยู่จุดเดียวครับ อีกอย่างเกมไม่ได้ลงละเอียด ขนาดไปถึงกระดูกข้อที่เท่าไหร่)
+(ร่างกายมี `สันหลัง` อยู่จุดเดียวครับ อีกอย่างเกมไม่ได้ลงละเอียดขนาดไปถึงกระดูกข้อที่เท่าไหร่)
 
-![anatmoy of human pawn](https://rimworldwiki.com/images/7/76/Anatmoy_of_the_pawn.png)
-
-Humanoid Part | Translation
---------------|-------------
-head          | หัว
-ear           | หู
-eye           | ตา
-nose          | จมูก
-jaw           | กราม
-neck          | คอ
-shoulder      | ไหล่
-clavicle      | ไหปลาร้า
-arm           | แขน
-humerus       | ต้นแขน
-radius        | ท่อนแขน
-hand          | มือ
-finger        | นิ้ว
-thumb         | นิ้วโป้ง
-index finger  | นิ้วชี้
-middle finger | นิ้วกลาง
-ring finger   | นิ้วนาง
-pinky finger  | นิ้วก้อย
-torso         | ลำตัว
-sternum       | สันอก
-ribs          | ซี่โครง
-ribcage       | ซี่โครง
-spine         | สันหลัง
-pelvis        | เชิงกราน
-waist         | เอว
-leg           | ขา
-femur         | โคนขา
-tibia         | หน้าแข้ง
-foot          | เท้า
-toe           | นิ้วเท้า
-big toe       | นิ้วโป้งเท้า
-second toe    | นิ้วชี้เท้า
-third toe     | นิ้วกลางเท้า
-fourth toe    | นิ้วนางเท้า
-little toe    | นิ้วก้อยเท้า
-brain         | สมอง
-skull         | กระโหลก
-heart         | หัวใจ
-lung          | ปอด
-liver         | ตับ
-kidney        | ไต
-stomach       | กระเพาะ
-
-อื่นๆนอกจากนี้ ดูใน `BodyDef`, [`BodyPartDef`](../tree/master/DefInjected/BodyPartDef), `BodyPartGroupDef`
+ทั้งหมดให้ไปดูใน `BodyDef`, [`BodyPartDef`](../tree/master/DefInjected/BodyPartDef), `BodyPartGroupDef`
 
 ## Biomes
 
@@ -381,7 +348,7 @@ stomach       | กระเพาะ
 เช่น
 - Temperate zone คือ เขตอบอุ่น
 - Tropical zone คือ เขตร้อน
-- Boreal zone คือ เขตหนาว (ซีกโลกเหนือ หากโดยเจาะจง)
+- Boreal zone คือ เขตหนาว (ฝั่งซีกโลกเหนือ หากโดยเจาะจง)
 
 เป็นต้น
 
@@ -402,7 +369,7 @@ extreme desert      | ทะเลทรายสุดขั้ว
 lake                | ทะเลสาป
 ocean               | มหาสมุทร
 
-## Events
+## Game Conditions
 
 ดูใน [`GameConditionDef`](https://github.com/Ludeon/RimWorld-Thai/tree/master/DefInjected/GameConditionDef)
 
