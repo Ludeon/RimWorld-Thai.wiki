@@ -42,7 +42,8 @@ to reduces ambiguity, mistake and improves translation overall.
 * https://rimworldwiki.com/wiki/Main_Page
 * https://ludeon.com/forums/index.php?topic=43979.0
 - https://dict.longdo.com
-- http://www.royin.go.th/dictionary/index.php
+- https://www.merriam-webster.com
+- http://www.royin.go.th/dictionary
 - [พจนานุกรมคำใหม่ ฉบับราชบัณฑิตยสถาน](https://th.wiktionary.org/wiki/ดัชนี:พจนานุกรมคำใหม่_ฉบับราชบัณฑิตยสถาน/ก) - คำตลาด หมายถึงคำนิยมพูดปาก ที่ไม่มีในพจนานุกรม
 - [บอตแก้คำผิด ของวิกิพีเดีย](https://th.wikipedia.org/wiki/%E0%B8%A7%E0%B8%B4%E0%B8%81%E0%B8%B4%E0%B8%9E%E0%B8%B5%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2:%E0%B8%9A%E0%B8%AD%E0%B8%95/%E0%B8%9A%E0%B8%AD%E0%B8%95%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%84%E0%B8%B3%E0%B8%9C%E0%B8%B4%E0%B8%94) - มีคำทับศัพท์ที่เขียนผิดบ่อย
 - [คำที่มักเขียนผิด ในภาษาไทย](https://th.wikipedia.org/wiki/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%B3%E0%B9%83%E0%B8%99%E0%B8%A0%E0%B8%B2%E0%B8%A9%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B1%E0%B8%81%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99%E0%B8%9C%E0%B8%B4%E0%B8%94)
@@ -70,7 +71,7 @@ Bill                | ใบสั่ง                   |                    
 Biome               | ไบโอม                    |                                | คำนี้ใช้ทับศัพท์แพร่หลาย และเหมาะสมกับความหมายในเกม แต่หากในบริบทใดที่เหมาะก็ใช้คำ `ชีวนิเวศ` ได้เช่นกัน
 Blueprint           | พิมพ์เขียว               |                                |
 Bond                | ผูกพันธ์                 |                                |
-Camp                | แคมป์                    |                                |
+Camp                | แคมป์                    | ค่าย                           |
 Caravan             | คาราวาน                  | กองคาราวาน                     |
 Clear               | เคลียร์                  |                                |
 Colony              | อาณานิคม                 |                                |
@@ -88,6 +89,7 @@ Factions            | ฝ่าย                     | ฝักฝ่าย  
 Factor              | ปัจจัย                   |                                |
 Flagstone           | หินปูพื้น                | แผ่นหินปูพื้น                  |
 Forbid              | ห้าม                     | หวงห้าม                        |
+Friendly            | มิตร                     |                                |
 Furniture           | เฟอร์นิเจอร์             |                                | จริงๆภาษาไทยมีคำว่า `เครื่องเรือน` แต่ไม่ได้เอามาใช้
 Generate            | สร้าง                    | ให้กำเนิด                      |
 Goodwill            | ไมตรีจิต                 |                                |
@@ -171,7 +173,7 @@ Transport Pods | กระสวยขนส่ง    |
 
 ## Tech levels
 
-อยู่ใน [`Enums.xml`](https://github.com/Ludeon/RimWorld-Thai/blob/master/Keyed/Enums.xml)
+อยู่ใน [`Enums.xml`](../blob/master/Keyed/Enums.xml)
 
 Tech levels | Translation   | Note
 ------------|---------------|------------------------------------------------------------------------------------------------------------------------------
@@ -215,6 +217,7 @@ Concrete | คอนกรีต
 
 Things               | Translation     | Note
 ---------------------|-----------------|-----
+AI Core              | แก่นเอไอ        |
 Chunk                | ชิ้นส่วน        |
 Components           | คอมโพเน้นท์     |
 Parka                | เสื้อคลุม       |
@@ -233,15 +236,37 @@ Sensor Cluster     | เซนเซอร์คลัสเตอร์
 
 ## Creatures
 
-Creature  | Translation
-----------|------------
-Thrumbo   | ธรัมโบ
-Mechanoid | เมคานอยด์
+ไม่ได้เอามาลงตารางหมด อื่นๆให้อ้างอิงจากใน `PawnKindDef`, `ThingDef/Races_*`
+
+สำหรับสัตว์ประเภทต่างๆหากไม่รู้จักลอง search google ดูครับ ส่วนมากมีในโลกจริง เว้นบางอย่างมีเฉพาะในเกม (เช่น บูมมาลูบ, สเปลโลเพด, ธรัมโบม, ฯลฯ)
+
+Creature           | Translation             | Note
+-------------------|-------------------------|----------------------------------------------------------------
+Alpaca             | อัลปากา                 |
+Alphabeaver        | อัลฟ่าบีเวอร์           |
+Thrumbo            | ธรัมโบ                  |
+Mechanoid          | เมคานอยด์               |
+Warg               | วาร์ก                   |
+Boomalope          | บูมมาลูบ                |
+Spelopede          | สเปลโลเพด               |
+Muffalo            | มัฟฟาโล่                |
+Megasloth          | สลอธยักษ์               |
+Gazelle            | กาเซลล์                 |
+Dromedary          | อูฐหนอกเดียว            |
+Caribou            | กวางแคริบู              | คนไทยรู้จักในชื่อ กวางแรนเดียร์ นั่นเอง
+ฺBoomrat            | บูมแรท                  | ใช้ทับศัพท์ไป แต่มาคิดดูอีกทีเรียก `หนูระเบิด` ก็เข้าท่าไม่น้อย
+Husky              | หมาฮัสกี้                  |
+Labrador Retriever | หมาลาบราดอร์ รีทรีฟเวอร์   |
+Yorkshire Terrier  | หมายอร์กเชียร์ เทอร์เรียร์ |
+Cassowary          | นกแคสโซแวรี             |
+Emu                | นกอีมู                  |
+Ostrich            | นกกระจอกเทศ             |
+Cougar             | เสือคูการ์              |
 
 Mechanoid type | Translation
 ---------------|------------
 Centipede      | ตะขาบกล
-Lancer         | แลนเซฮร์
+Lancer         | แลนเซอร์
 Scyther        | ไซเธอร์
 
 ## Effects
@@ -302,14 +327,14 @@ Painstopper | เพนสตอปเปอร์
 
 ![anatmoy of human pawn](https://rimworldwiki.com/images/7/76/Anatmoy_of_the_pawn.png)
 
-Part          | Translation
+Humanoid Part | Translation
 --------------|-------------
 head          | หัว
 ear           | หู
 eye           | ตา
 nose          | จมูก
 jaw           | กราม
-neck          | ลำคอ
+neck          | คอ
 shoulder      | ไหล่
 clavicle      | ไหปลาร้า
 arm           | แขน
@@ -325,6 +350,7 @@ pinky finger  | นิ้วก้อย
 torso         | ลำตัว
 sternum       | สันอก
 ribs          | ซี่โครง
+ribcage       | ซี่โครง
 spine         | สันหลัง
 pelvis        | เชิงกราน
 waist         | เอว
@@ -346,8 +372,7 @@ liver         | ตับ
 kidney        | ไต
 stomach       | กระเพาะ
 
-
-อื่นๆนอกจากนี้ ดูใน `BodyDef`, `BodyPartDef`, `BodyPartGroupDef`
+อื่นๆนอกจากนี้ ดูใน `BodyDef`, [`BodyPartDef`](../tree/master/DefInjected/BodyPartDef), `BodyPartGroupDef`
 
 ## Biomes
 
