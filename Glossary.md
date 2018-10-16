@@ -23,7 +23,7 @@ to reduces ambiguity, mistake and improves translation overall.
 
 * https://rimworldgame.com/backstory
 * https://rimworldwiki.com/wiki/Main_Page
-* https://ludeon.com/forums/index.php?topic=43979.0
+* https://ludeon.com/forums/index.php?topic=43979.0 - keyed translations format
 - https://dict.longdo.com
 - https://www.merriam-webster.com
 - http://www.royin.go.th/dictionary
@@ -33,6 +33,7 @@ to reduces ambiguity, mistake and improves translation overall.
 
 ## Table of Contents <!-- omit in toc -->
 - [General](#general)
+    - [Stats](#stats)
 - [Materials](#materials)
 - [Tech levels](#tech-levels)
 - [Items](#items)
@@ -41,10 +42,11 @@ to reduces ambiguity, mistake and improves translation overall.
 - [Effects](#effects)
 - [Creatures](#creatures)
     - [Mechanoid types](#mechanoid-types)
-    - [Implants](#implants)
     - [Body parts](#body-parts)
+    - [Implants](#implants)
+- [Incidents](#incidents)
+    - [Game Conditions](#game-conditions)
 - [Biomes](#biomes)
-- [Game Conditions](#game-conditions)
 - [Scenario](#scenario)
 - [Quadrums](#quadrums)
 - [Credits](#credits)
@@ -58,7 +60,7 @@ to reduces ambiguity, mistake and improves translation overall.
 ถ้าแปลดี ผู้เล่นจะแค่เห็นคำผ่านตาแว่บๆ ก็เชื่อมความหมายในหัวได้แล้ว ดังนั้นพยายามใช้คำเดิมๆไว้ก่อน
 
 Word                | Translation              | Alternative                    | Note
---------------------|--------------------------|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+--------------------|--------------------------|--------------------------------|-------------------------------------
 Active              | ใช้งาน                   |                                |
 Allow               | อญุญาต                   |                                | ระวังเขียนผิด ไม่ใช่ `อญุญาติ`
 Area                | พื้นที่                  | บริเวณ                         |
@@ -91,7 +93,6 @@ Drone               | โดรน                     |                        
 Enable              | เปิดใช้                  |                                |
 Equip               | ใช้งาน                   | สวมใส่                         |
 Factions            | ฝ่าย                     | ฝักฝ่าย                        |
-Factor              | ปัจจัย                   |                                |
 Flagstone           | หินปูพื้น                | แผ่นหินปูพื้น                  |
 Forbid              | ห้าม                     | หวงห้าม                        |
 Form caravan        | ตั้งคาราวาน              | ตั้งกองคาราวาน                 |
@@ -111,17 +112,17 @@ Learning Helper     | ตัวช่วยฝึกหัด            | ต�
 Level               | ระดับ                    | เลเวล                          |
 Log                 | บันทึก                   |                                | (Log ที่เป็นการ logging ข้อมูลต่างๆ ไม่ใช่หมายถึง Log ที่แปลว่า ไม้ซุง)
 Material            | วัสดุ                    |                                |
+Melee               | รบประชิด                 | สู้ระยะประชิด                  |
 Mental Break        | สติแตก                   |                                |
 Mental state        | สภาพจิตใจ                |                                |
 Misc                | เบ็ดเตล็ด                |                                |
 Mods                | Mods                     |                                | หรือจะทับศัพท์ว่า `ม็อด` ไปเลย?? *[[ขอความเห็น](https://ludeon.com/forums/index.php?topic=45589.0)]*
-Multiplier          | คูณ                      | ทวีคูณ, ตัวคูณ                 | การแปลประโยคที่มีคำนี้ต้องใช้ศาสตร์ในการเรียงคำหน่อยเด้อ ถ้านึกไม่ออกจริงๆก็ยัด `ตัวคูณ` ไปแล้วกัน
 Note                | โน้ต                     |                                | อย่าใช้คำ `บันทึก` มันจะไปงงกับคำแปล `Log`
-Offset              | หักล้าง                  | บวกลบ                          |
 Object              | วัตถุ                    |                                |
 Passion             | Passion                  |                                | ภาษาไทยมีคำว่า `หลงใหล` แต่คิดว่าไม่เหมาะ จึงไม่แปล
 Party               | ปาตี้                    |                                |
 Precious minerals   | แร่ธาตุมีค่า             |                                |
+Planet              | ดาวเคราะห์               |                                |
 Planetkiller        | ทำลายดาวเคราะห์          |                                |
 Planetkiller Weapon | อาวุธทำลายล้างดาวเคราะห์ |                                |
 Psychic Drone       | โดรนพลังจิต              |                                |
@@ -166,11 +167,11 @@ Version             | เวอร์ชั่น                |              
 Zoom                | ซูม                      |                                |
 Zone                | โซน                      |                                |
 
-Trade    | Translation | Alternative
----------|-------------|----------------
-Trade    | แลกเปลื่ยน  | ซื้อขาย, ค้าขาย
-Trader   | พ่อค้า      | พณิช
-Merchant | พ่อค้า      | วาณิช
+Trade    | Translation | Alternative     | Note
+---------|-------------|-----------------|-----
+Trade    | แลกเปลื่ยน  | ซื้อขาย, ค้าขาย |
+Trader   | พ่อค้า      | พณิช            |
+Merchant | พ่อค้า      | วาณิช           |
 
 Pod Type       | Translation        | Note
 ---------------|--------------------|-----------------------------------------------
@@ -180,6 +181,27 @@ Drop Pods      | กระสวยทิ้งดิ่ง     |
 Transport Pods | กระสวยขนส่ง        |
 Pod Launcher   | เครื่องปล่อยกระสวย |
 
+### Stats
+
+Stat            | Translation     | Alternative      | Note
+----------------|-----------------|------------------|--------------------------------------------------------------------------------------------------------
+Amount          | ปริมาณ          | จำนวน            |
+Damage          | ความเสียหาย     | สร้างความเสียหาย | ขึ้นกับบริบทเป็นหลัก ถ้าเป็น stat ของไอเท็ม ดูว่าค่านั้นของไอเท็มหมายถึง `สร้าง` หรือ `รับ` ความเสียหาย
+Efficiency      | ประสิทธิภาพ     |                  |
+Effectiveness   | ประสิทธิผล      |                  |
+Factor          | ปัจจัย          |                  |
+Improvement     | ดีขึ้น          |                  |
+Multiplier      | คูณ             | ทวีคูณ, ตัวคูณ   | การแปลประโยคที่มีคำนี้ต้องใช้ศาสตร์ในการเรียงคำหน่อย ถ้านึกไม่ออกจริงๆก็ยัด `ตัวคูณ` ไปแล้วกัน
+Material effect | ผลกระทบจากวัสดุ |                  |
+Offset          | หักล้าง         | บวกลบ            |
+Quality         | คุณภาพ          |                  |
+Radius          | รัศมี           |                  |
+Rate            | อัตรา           |                  |
+Sensitivity     | ความไวต่อ...    |                  |
+Speed           | ความเร็ว        |                  |
+Threshold       | เส้นแบ่ง         |                  |
+Yield           | ผลผลิต          |                  |
+
 ## Materials
 
 General Material | Translation
@@ -188,20 +210,21 @@ Concrete         | คอนกรีต
 
 Lumber | Translation
 -------|------------
-Wood   | ไม้ซุง, ไม้
+Wood   | ไม้
+Log    | ไม้ซุง
 Plank  | ไม้แผ่น
 
 Metals   | Translation | Note
 ---------|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-Gold     | ทอง, แร่ทอง |
+Gold     | แร่ทอง      |
 Plasteel | พลาสตีล     |
 Silver   | แร่เงิน     | ไม่ใช้คำว่า `เงิน` เพราะจะสับสนกับความหมายคำว่า `Money` / แม้ในเกมจะใช้ Silver เป็นหน่วยเงินด้วย แต่โดยคุณลักษณะตัวมันจริงๆ คือ `แร่เงิน` (explicit) ไม่ใช่ `เงิน` (implicit)
 Steel    | เหล็กกล้า   | ประเด็นคือคำ `เหล็ก` หมายถึง Steel, Iron ก็ได้ -- แต่คำ `เหล็กกล้า` หมายถึง Steel เท่านั้น
 Uranium  | ยูเรเนียม   |
 
 Stone     | Translation
-----------|------------------
-Granite   | หินแกรนิต, แกรนิต
+----------|------------
+Granite   | หินแกรนิต
 Limestone | หินปูน
 Marble    | หินอ่อน
 Sandstone | หินทราย
@@ -224,21 +247,25 @@ Archotech   | Archotech     | *[[ขอความเห็น](https://ludeon.
 
 ## Items
 
+ดูใน `ThingDef`
+
+ในตารางนี้ยกมาเฉพาะที่จำเป็น
+
 Things               | Translation     | Note
----------------------|-----------------|-----
+---------------------|-----------------|-----------------------------------------------------------------------------------------------------------------
 Chunk                | ชิ้นส่วน        |
 Components           | คอมโพเน้นท์     |
-Parka                | เสื้อคลุม       |
+Parka                | ปาร์เกอะ        | เสื้อ Parka เห็นได้เฉพาะเขตหนาวของโลก ประเทศไทยเราไม่มีคำนี้ให้เลย (จะแปลว่าเสื้อคลุมยาวก็กระไรอยู่ ไม่เจาะจงพอ)
 Orbital Trade Beacon | เทรดบีคอนวงโคจร |
 Comms Console        | คอนโซลสื่อสาร   |
-
-*(... รอเพิ่มรายละเอียด ยังแปลไปไม่ถึง ...)*
+Mech Serum           | ซีรั่มกล...     |
 
 ### Ship
 
 Ship Parts         | Translation
 -------------------|------------------
 AI Core            | แก่นเอไอ
+AI Persona Core    | แก่นบุคลิกภาพเอไอ
 Computer Core      | แกนคอมพิวเตอร์
 Cryptosleep casket | โลงคริปโตสลีป
 Structural Beam    | คานโครงสร้าง
@@ -276,7 +303,7 @@ Smokeleaf | Smokeleaf
 ## Effects
 
 Effect     | Translation
-:----------|:-----------
+:----------|:-------------------
 Stun       | มึนงง, มึน
 Blunt      | กระแทก
 Cut        | ฟัน
@@ -286,7 +313,7 @@ Crush      | บด
 Poke       | กระทุ้ง
 Scratch    | ข่วน
 Stab       | แทง
-Downed     | หมดสภาพ
+Downed     | หมดสภาพ, ล้มหมดสภาพ
 
 ## Creatures
 
@@ -324,6 +351,12 @@ Centipede | ตะขาบกล
 Lancer    | แลนเซอร์
 Scyther   | ไซเธอร์
 
+### Body parts
+
+ทั้งหมดให้ไปดูใน `BodyDef`, [`BodyPartDef`](../tree/master/DefInjected/BodyPartDef), `BodyPartGroupDef`
+
+ส่วนที่หมายถึง`กระดูก` เช่น `กระดูกสันหลัง`, `กระดูกไหปลาร้า` เป็นต้น จะแปลโดยตัดคำว่า `กระดูก` ออก ซึ่งความหมายก็ยังเข้าใจได้ดังเดิม 
+
 ### Implants
 
 Implant     | Translation
@@ -331,30 +364,23 @@ Implant     | Translation
 Joywire     | จอยไวร์
 Painstopper | เพนสตอปเปอร์
 
-### Body parts
 
-ส่วนที่หมายถึง`กระดูก` เช่น `กระดูกสันหลัง`, `กระดูกไหปลาร้า` เป็นต้น จะแปลโดยตัดคำว่า `กระดูก` ออก
+## Incidents
 
-ซึ่งในภาษาไทย แม้ตัดคำ `กระดูก` ออกแล้ว ความหมายก็ยังเข้าใจได้ดังเดิม 
+### Game Conditions
 
-(ร่างกายมี `สันหลัง` อยู่จุดเดียวครับ อีกอย่างเกมไม่ได้ลงละเอียดขนาดไปถึงกระดูกข้อที่เท่าไหร่)
+ดูใน [`GameConditionDef`](https://github.com/Ludeon/RimWorld-Thai/tree/master/DefInjected/GameConditionDef)
 
-ทั้งหมดให้ไปดูใน `BodyDef`, [`BodyPartDef`](../tree/master/DefInjected/BodyPartDef), `BodyPartGroupDef`
+เฉพาะบางส่วน ขออธิบายเพิ่มเติม
+
+* `Aurora` --> อ้าง [ข้อมูลจากวิกิพีเดีย](https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%AD%E0%B9%82%E0%B8%A3%E0%B8%A3%E0%B8%B2_(%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B9%8C)) ทำให้ไม่แปลเป็น `แสงเหนือ` ซึ่งไปหมายถึง Aurora Borealis แทน จึงแปลทับศัพท์เลย
+* `Eclipse` --> มันคือ [อุปราคา](https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%B8%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2อุปราคา) ครับ ถ้าเกมเจาะจงว่า: ดวงจันทร์บังดาวเคราะห์ ก็แปล `สุริยุปราคา`, ถ้าดาวเคราะห์บังดวงจันทร์ ก็แปล `จันทรุปราคา`
 
 ## Biomes
 
-ในด้านชีววิทยา บางคำเรามีภาษาไทยให้อยู่แล้ว
-
-เช่น
-- Temperate zone คือ เขตอบอุ่น
-- Tropical zone คือ เขตร้อน
-- Boreal zone คือ เขตหนาว (ฝั่งซีกโลกเหนือ หากโดยเจาะจง)
-
-เป็นต้น
-
 Biomes              | Translation
 --------------------|----------------
-boreal forest       | ป่าเขตหนาว
+Boreal forest       | ป่าเขตหนาว
 cold bog            | พรุเย็น
 ice sheet           | แผ่นน้ำแข็ง
 sea ice             | ทะเลน้ำแข็ง
@@ -368,15 +394,6 @@ desert              | ทะเลทราย
 extreme desert      | ทะเลทรายสุดขั้ว
 lake                | ทะเลสาป
 ocean               | มหาสมุทร
-
-## Game Conditions
-
-ดูใน [`GameConditionDef`](https://github.com/Ludeon/RimWorld-Thai/tree/master/DefInjected/GameConditionDef)
-
-เฉพาะบางส่วน ขออธิบายเพิ่มเติม
-
-* `Aurora` --> อ้าง [ข้อมูลจากวิกิพีเดีย](https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%AD%E0%B9%82%E0%B8%A3%E0%B8%A3%E0%B8%B2_(%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%95%E0%B8%A3%E0%B9%8C)) ทำให้ไม่แปลเป็น `แสงเหนือ` ซึ่งไปหมายถึง Aurora Borealis แทน จึงแปลทับศัพท์เลย
-* `Eclipse` --> มันคือ [อุปราคา](https://th.wikipedia.org/wiki/%E0%B8%AD%E0%B8%B8%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2อุปราคา) ครับ เกมไม่ได้เจาะจงไปว่าเป็น `จันทรุปราคา` หรือ `สุริยุปราคา`
 
 ## Scenario
 
