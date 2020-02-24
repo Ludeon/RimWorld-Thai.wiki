@@ -91,6 +91,7 @@ Dialog              | หน้าต่าง                 |                
 Draft               | เกณฑ์                    |                                |
 Drone               | โดรน                     |                                |
 Enable              | เปิดใช้                  |                                |
+Entropy             | เอนโทรปี                |                                 |
 Equip               | ใช้งาน                   | สวมใส่                         |
 Factions            | ฝ่าย                     | ฝักฝ่าย                        |
 Flagstone           | หินปูพื้น                | แผ่นหินปูพื้น                  |
