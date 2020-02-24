@@ -25,7 +25,7 @@ Each commit message consists of a **header**, a **body** and a **footer**.
 The **header** has a special format that includes: a **type** and a **subject**:
 
 ```
-<type>: <subject>
+<type> <subject>
 
 <body>
 
@@ -42,9 +42,7 @@ Must be one of the following:
 * __Add__ -- new translation which mostly replace `TODO`
 * __Edit__ -- change exist translation to better or more correct one
 * __Update__ -- when combine *Add* + *Edit* types
-* __Fix__ -- typos, [formatting keyed](https://ludeon.com/forums/index.php?topic=43979.0), etc - that will NOT change meaning of translations
-* __Style__ -- change for better render in game (white-space, new-line, word style, word positioning)
-* __Docs__ -- documentation only changes
+* __Fix__ -- typos, styling for better reability, [formatting keyed](https://ludeon.com/forums/index.php?topic=43979.0), etc - that will NOT change meaning of translations
 * __Clean__ -- specific for commits when after game update > run the In-Game Cleaner tool > fixed game-breaking changes
 
 #### Subject
@@ -82,25 +80,23 @@ A commit with this format is automatically created by the `git revert` command.
 
 ### Example for a commit message
 ```
-Add: new translates from game vN.X.Y
+Add new translates from game vN.X.Y
 
-Add: more in rulePack list
+Add more in rulePack list
 
-Edit: confuse word when see in game
+Edit confuse word when see in game
 
-Style: to proper word-wrap in game UI button
+Fix style to proper word-wrap in game UI button
 
-Style: easily readout at glance
+Fix style to be easily readout at glance
 
-Update: complete all def inject
+Update complete all def inject
 
-Fix: typos of word `Ball`
+Fix typos of word `Ball`
 
-Fix: keyed symbol {N} to {N_label}
+Fix keyed symbol {N} to {N_label}
 
-Docs: details in Readme
-
-Clean: for RimWorld version Y.X.N compatible
+Clean for RimWorld version Y.X.N compatible
 ```
 
 ### Great git commit message style
