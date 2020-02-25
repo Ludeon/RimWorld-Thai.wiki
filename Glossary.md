@@ -13,9 +13,15 @@ to reduces ambiguity, mistake and improves translation overall.
 
 แต่คำแปลในตารางนี้*ไม่ตายตัว* อย่างที่ทราบคำภาษาอังกฤษหนึ่งๆ สามารถหมายความได้หลากหลาย แตกต่างกันในแต่ละ context ที่ใช้ และความหมายเดียวกัน ก็เขียน-พูดได้หลายแบบ (ภาษาไทยเองก็เช่นกัน)
 
-*ผู้แปลสามารถใช้คำตามเห็นควร* ถ้าเห็นว่ามีคำอื่นเหมาะสมใส่เพิ่มในตารางเลย -- **ผู้แปลท่านอื่นจะได้ใช้คำไปในทางเดียวกัน** --
+ผู้แปลสามารถใช้คำตามเห็นควร ถ้าเห็นว่ามีคำอื่นเหมาะสมใส่เพิ่มในตารางเลย -- **ผู้แปลท่านอื่นจะได้ใช้คำไปในทางเดียวกัน** --
 
-และช่วยนึกถึงคนเล่นเกมด้วยว่าอ่านเข้าใจไหม ควรเทสดูในเกมหลังแปล
+ช่วยนึกถึงคนเล่นเกมด้วยว่าอ่านเข้าใจไหม ควรเทสดูในเกมหลังแปล
+
+ในการแปลโปรแกรม ข้อความส่วนมากเป็นส่วนติดต่อผู้ใช้ (User Interface) ซะเยอะ
+
+หมายความว่าผู้เล่นจะเห็นคำนั้นไปตลอดเวลาที่เล่นเกม เล่นสิบชั่วโมงก็เห็นกันอยู่สิบชั่วโมง จนจำขึ้นใจบางที ความคงที่ (Consistency) ในการใช้คำจึงมีความสำคัญมาก 
+
+ถ้าแปลดี ผู้เล่นจะแค่เห็นคำผ่านตาแว่บๆ ก็เชื่อมความหมายในหัวได้แล้ว ดังนั้นพยายามใช้คำเดิมๆไว้ก่อน
 
 หรือหากไม่แน่ใจ มีข้อสงสัย คำถามใดๆ เปิด [Issue](https://github.com/Ludeon/RimWorld-Thai/issues) หรือโพสลง [กระทู้](https://ludeon.com/forums/index.php?topic=45589.0) ได้เลยครับ XD
 
@@ -33,31 +39,25 @@ to reduces ambiguity, mistake and improves translation overall.
 
 ## Table of Contents <!-- omit in toc -->
 - [General](#general)
-    - [Stats](#stats)
+  - [Stats](#stats)
 - [Materials](#materials)
 - [Tech levels](#tech-levels)
 - [Items](#items)
-    - [Ship](#ship)
-    - [Drugs](#drugs)
+  - [Ship](#ship)
+  - [Drugs](#drugs)
 - [Effects](#effects)
 - [Creatures](#creatures)
-    - [Mechanoid types](#mechanoid-types)
-    - [Body parts](#body-parts)
-    - [Implants](#implants)
+  - [Mechanoid types](#mechanoid-types)
+  - [Body parts](#body-parts)
+  - [Implants](#implants)
 - [Incidents](#incidents)
-    - [Game Conditions](#game-conditions)
+  - [Game Conditions](#game-conditions)
 - [Biomes](#biomes)
 - [Scenario](#scenario)
 - [Quadrums](#quadrums)
 - [Credits](#credits)
 
 ## General
-
-ในการแปลโปรแกรม ข้อความส่วนมากเป็นส่วนติดต่อผู้ใช้ (User Interface) ซะเยอะ
-
-หมายความว่าผู้เล่นจะเห็นคำนั้นไปตลอดเวลาที่เล่นเกม เล่นสิบชั่วโมงก็เห็นกันอยู่สิบชั่วโมง จนจำขึ้นใจบางที ความคงที่ (Consistency) ในการใช้คำจึงมีความสำคัญมาก 
-
-ถ้าแปลดี ผู้เล่นจะแค่เห็นคำผ่านตาแว่บๆ ก็เชื่อมความหมายในหัวได้แล้ว ดังนั้นพยายามใช้คำเดิมๆไว้ก่อน
 
 Word                | Translation              | Alternative                    | Note
 --------------------|--------------------------|--------------------------------|-------------------------------------
@@ -117,8 +117,8 @@ Melee               | รบประชิด                 | สู้ระ
 Mental Break        | สติแตก                   |                                |
 Mental state        | สภาพจิตใจ                |                                |
 Misc                | เบ็ดเตล็ด                |                                |
-Mods                | Mods                     |                                | หรือจะทับศัพท์ว่า `ม็อด` ไปเลย?? *[[ขอความเห็น](https://ludeon.com/forums/index.php?topic=45589.0)]*
-Monument Marker | มาร์คอนุสาวรีย์  |  |
+Mods                | ม็อด                     |                                | 
+Monument Marker     | มาร์คอนุสาวรีย์               |                               |
 Note                | โน้ต                     |                                | อย่าใช้คำ `บันทึก` มันจะไปงงกับคำแปล `Log`
 Object              | วัตถุ                    |                                |
 Passion             | Passion                  |                                | ภาษาไทยมีคำว่า `หลงใหล` แต่คิดว่าไม่เหมาะ จึงไม่แปล
@@ -158,6 +158,7 @@ Terrain             | ภูมิประเทศ               | ผืน�
 Techprint | พิมพ์เทค |  |
 Trainability        | ศักยภาพการฝึก            |                                | หรือแปลยาวๆ เช่น `ศักยภาพในการฝึกฝน`, `ศักยภาพเมื่อฝึกฝน`
 Traveler            | นักเดินทาง               |                                |
+Trait               | อุปนิสัย                 |                                 |
 Tribe               | เผ่าชน                   | เผ่า                           |
 Tribesman           | ชนเผ่า                   |                                |
 Tribesperson        | ชาวเผ่า                  |                                |
