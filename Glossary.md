@@ -1,4 +1,4 @@
-List translation of commons or technical specific words.
+List translation of commons or technical words.
 
 We need some sort of consent list to get translators on the same page,
 to reduces ambiguity, mistake and improves translation overall.
@@ -74,7 +74,7 @@ Base                | ฐาน                      | ค่าฐาน       
 Bill                | ใบสั่ง                   |                                |
 Biome               | ไบโอม                    |                                | คำนี้ใช้ทับศัพท์แพร่หลาย และเหมาะสมกับความหมายในเกม แต่หากในบริบทใดที่เหมาะก็ใช้คำ `ชีวนิเวศ` ได้เช่นกัน
 Blueprint           | พิมพ์เขียว               |                                |
-Bond                | ผูกพันธ์                 |                                |
+Bond                | ผูกพันธ์                 | เชื่อมโยง                           | ถ้าใช้กับอาวุธ `Bladelink` ให้แปลว่า `เชื่อมโยง`
 Body part           | อวัยวะ                   |                                |
 Camp                | แคมป์                    | ค่าย                           |
 Caravan             | คาราวาน                  | กองคาราวาน                     |
@@ -106,6 +106,7 @@ History             | ประวัติศาสตร์            |      
 Hit points          | HP                       |                                | ใครมีคำแปลดีกว่านี้ช่วยที *[[ขอความเห็น](https://ludeon.com/forums/index.php?topic=45589.0)]*
 Humanoid            | ฮิวแมนนอยด์              | รูปร่างมนุษย์                  | ดูบริบทของประโยคเป็นหลักเลย
 Hostile             | ปรปักษ์                  | ศัตรู                          |
+Home faction        | ฝักฝ่ายดั้งเดิม               |                               |
 Inactive            | ไม่ใช้งาน                |                                |
 Interaction spot    | จุดโต้ตอบ                |                                |
 Item                | ไอเท็ม                   |                                | ทับศัพท์ แม้เป็นคำนามทั่วไป แต่ในวงการเกมผู้เล่นชาวไทยคุ้นเคยคำนี้ และใช้จนกลายเป็นภาษาไทย(คำยืม)ไปแล้ว **แต่หากบริบทเหมาะสมสามารถใช้ `ของ` หรือ `สิ่งของ` ได้ตามสมควร**
@@ -150,6 +151,7 @@ Steam               | Steam                    |                                
 Stockpile           | คลัง                     | คลังเก็บของ                    |
 Stockpile Zone      | โซนเก็บของ               |                                |
 Storyteller         | ผู้ดำเนินเรื่อง          |                                |
+Spawn               | ก่อกำเนิด, กำเนิด     |                                   |
 Tend, Tending       | รักษา                    | ดูแลรักษา                      |
 Toggle              | สลับ, เปิด-ปิด           |                                | แล้วแต่คำไหนอ่านในประโยคแล้วเข้าใจง่ายกว่า เวลาใช้ `เปิด-ปิด` ตามคั่นด้วยเว้นวรรคหรือคำเชื่อม จะทำให้อ่านง่ายขึ้น ตัวอย่าง "เปิด-ปิดให้ยิงปืนได้ทุกเมื่อตามใจ" หรือ "เปิด-ปิด สวิตช์ไฟ" เป็นต้น
 Title               | บรรดาศักดิ์              |                                |
@@ -166,7 +168,7 @@ Unforbid            | ถอนห้าม                  | ไม่หว�
 Uninstall           | ถอนติดตั้ง               |                                |
 Waypoint            | เวย์พอยท์                |                                |
 Wealth              | ความมั่งคั่ง             | สมบัติ, มั่งมี                 |
-Workshop            | Workshop                 |                                | ชื่อเฉพาะ ไม่แปล
+Workshop            | Workshop                 |                                | ชื่อเฉพาะ ฟังชั่นหนึ่งของสตีม ไม่แปล
 Version             | เวอร์ชั่น                |                                |
 Zoom                | ซูม                      |                                |
 Zone                | โซน                      |                                |
@@ -179,11 +181,16 @@ Merchant | พ่อค้า      | วาณิช           |
 
 Pod Type       | Translation        | Note
 ---------------|--------------------|-----------------------------------------------
+Shuttle        | ยานกระสวย      |
 Pods           | กระสวย             | คำว่า `Pod` นี้ หมายถึงยานเล็กๆใช้ในการเดินทาง
 Escape Pods    | กระสวยหลบหนี       |
 Drop Pods      | กระสวยทิ้งดิ่ง     |
 Transport Pods | กระสวยขนส่ง        |
 Pod Launcher   | เครื่องปล่อยกระสวย |
+
+Abilities       | Translation        | Note
+----------------|--------------------|-----------------------------------------------
+Psychic entropy | เอนโทรปีพลังจิต        |
 
 ### Stats
 
@@ -298,6 +305,7 @@ Go-juice        | Go-juice
 Flake           | Flake
 Wake-up         | Wake-up
 Yayo            | Yayo
+Mechanites      | เมคคาไนท์
 
 Chemical  | Translation
 ----------|------------
