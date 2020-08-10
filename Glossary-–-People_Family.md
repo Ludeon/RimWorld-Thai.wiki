@@ -1,9 +1,9 @@
 Word                | Translation              | Alternative                    | Note
 --------------------|--------------------------|--------------------------------|-------------------------------------
-mother              |                 |                                |
-son                 |                 |                                |
-father              |                 |                                |
-brother             |                 |                                |
-uncle               |                 |                                |
-nephew              |                 |                                |
-aunt                |                 |                                |
+mother              |  แม่               |                                |
+son                 |  ลูกชาย               |                                |
+father              |  พ่อ               |                                |
+brother             |  พี่น้อง               |                                |
+uncle               |  ลุง               |                                |
+nephew              |  หลาน               |                                |
+aunt                |  ป้า               |                                |
