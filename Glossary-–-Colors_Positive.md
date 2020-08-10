@@ -1,0 +1,35 @@
+Word                | Translation              | Alternative                    | Note
+--------------------|--------------------------|--------------------------------|-------------------------------------
+hope                |  ความหวัง               |                                |
+love                |  ความรัก               |                                |
+strength            |  ความแข็งแกร่ง               |                                |
+struggle            |  การดิ้นรน               |                                |
+family              |  ครอบครัว               |                                |
+loyalty             |  ความภักดี               |                                |
+fun                 |  ความสนุก               |                                |
+bliss               |  ความผาสุก               |                                |
+plenty              |  ความอุดมสมบูรณ์               |                                |
+growth              |  การเจริญเติบโต               |                                |
+happiness           |  ความสุข               |                                |
+togetherness        |  ความพร้อมกัน               |                                |
+community           |  ชุมชน               |                                |
+affection           |  ความรักใคร่               |                                |
+intimacy            |  ความใกล้ชิด               |                                |
+fellowship          |  สัมพันธภาพ               |                                |
+friendship          |  มิตรภาพ               |                                |
+goodwill            |  ความหวังดี               |                                |
+devotion            |  การอุทิศตัว               |                                |
+harmony             |  ความปรองดอง               |                                |
+solidarity          |  ความสามัคคี               |                                |
+compassion          |  ความกรุณา               |                                |
+mercy               |  ความปราณี               |                                |
+patience            |  ความอดทน               |                                |
+sympathy            |  ความเห็นใจ               |                                |
+honesty             |  ความซื่อสัตย์               |                                |
+kindness            |  ความเมตตา               |                                |
+grace               |  ความงดงาม               |                                |
+decency             |  ความเหมาะสม               |                                |
+elegance            |  ความสละสลวย               |                                |
+camraderie          |  ความเป็นมิตร               |                                |
+brotherhood         |  ภราดรภาพ               |                                |
+safety              |  ความปลอดภัย               |                                |
