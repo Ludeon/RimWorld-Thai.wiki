@@ -1,63 +1,63 @@
 Word                | Translation              | Alternative                    | Note
 --------------------|--------------------------|--------------------------------|-------------------------------------
-killer              |                 |                                |
-murderer            |                 |                                |
-butcher             |                 |                                |
-hunter              |                 |                                |
-slayer              |                 |                                |
-exterminator        |                 |                                |
-deadbeat            |                 |                                |
-convict             |                 |                                |
-criminal            |                 |                                |
-crook               |                 |                                |
-lawbreaker          |                 |                                |
-offender            |                 |                                |
-thug                |                 |                                |
-gangster            |                 |                                |
-thief               |                 |                                |
-soldier             |                 |                                |
-assassin            |                 |                                |
-banger              |                 |                                |
-deplorable          |                 |                                |
-outlaw              |                 |                                |
-jailbird            |                 |                                |
-desperado           |                 |                                |
-deuce               |                 |                                |
-hustler             |                 |                                |
-malefactor          |                 |                                |
-sinner              |                 |                                |
-transgressor        |                 |                                |
-trespasser          |                 |                                |
-betrayer            |                 |                                |
-pirate              |                 |                                |
-shanker             |                 |                                |
-slicer              |                 |                                |
-cutter              |                 |                                |
-splitter            |                 |                                |
-facebeater          |                 |                                |
-stabber             |                 |                                |
-sniper              |                 |                                |
-crusher             |                 |                                |
-slicer              |                 |                                |
-shooter             |                 |                                |
-merchant            |                 |                                |
-owner               |                 |                                |
-reaper              |                 |                                |
-executioner         |                 |                                |
-cannibal            |                 |                                |
-violator            |                 |                                |
-deflier             |                 |                                |
-despoiler           |                 |                                |
-attacker            |                 |                                |
-ravager             |                 |                                |
-champion            |                 |                                |
-victor              |                 |                                |
-winner              |                 |                                |
-dominator           |                 |                                |
-conqueror           |                 |                                |
-vanquisher          |                 |                                |
-knight              |                 |                                |
-samurai             |                 |                                |
-hero                |                 |                                |
-king                |                 |                                |
-queen               |                 |                                |
+killer              |  นักฆ่า               |                                |
+murderer            |  ฆาตกร               |                                |
+butcher             |  นักเชือด               |                                |
+hunter              |  นักล่า               |                                |
+slayer              |  นักสังหาร               |                                |
+exterminator        |  นักทำลาย               |                                |
+deadbeat            |  คนไม่เอาไหน               |                                |
+convict             |  นักโทษ               |                                |
+criminal            |  อาชญากร               |                                |
+crook               |  มิจฉาชีพ               |                                |
+lawbreaker          |  ผู้ฝ่าฝืนกฏหมาย               |                                |
+offender            |  ผู้กระทำผิด               |                                |
+thug                |  นักเลง               |                                |
+gangster            |  วายร้าย               |                                |
+thief               |  โจร               |                                |
+soldier             |  ทหาร               |                                |
+assassin            |  นักลอบสังหาร               |                                |
+banger              |  อันธพาล               |                                |
+deplorable          |  คนน่าสังเวช               |                                |
+outlaw              |  ผู้ร้าย               |                                |
+jailbird            |  คนขี้คุก               |                                |
+desperado           |  ขุนโจร               |                                |
+deuce               |  ขุน               |                                |
+hustler             |  นักต้มตุ๋น               |                                |
+malefactor          |  ผู้ประพฤติชั่ว               |                                |
+sinner              |  คนบาป               |                                |
+transgressor        |  ผู้ฝ่าฝืน               |                                |
+trespasser          |  ผู้ละเมิด               |                                |
+betrayer            |  คนทรยศ               |                                |
+pirate              |  โจรสลัด               |                                |
+shanker             |  คนทิ่ม               |                                |
+slicer              |  คนเฉือน               |                                |
+cutter              |  คนตัด               |                                |
+splitter            |  คนผ่า               |                                |
+facebeater          |  คนทุบหน้า               |                                |
+stabber             |  คนแทง               |                                |
+sniper              |  นักแม่นปืน               |                                |
+crusher             |  คนบด               |                                |
+slicer              |  คนเฉือน               |                                |
+shooter             |  คนยิง               |                                |
+merchant            |  ผู้ค้า               |                                |
+owner               |  เจ้าของ               |                                |
+reaper              |  ยมทูต               |                                |
+executioner         |  เพชฌฆาต               |                                |
+cannibal            |  มนุษย์กินคน               |                                |
+violator            |  คนประทุษร้าย               |                                |
+deflier             |  โจรปล้นแปดเปื้อน               |                                |
+despoiler           |  โจรปล้นชิง               |                                |
+attacker            |  คนจู่โจม               |                                |
+ravager             |  คนล้างผลาญ               |                                |
+champion            |  แชมป์               |                                |
+victor              |  ผู้มีชัย               |                                |
+winner              |  ผู้ชนะ               |                                |
+dominator           |  ผู้ครอบงำ               |                                |
+conqueror           |  ผู้ปราชัย               |                                |
+vanquisher          |  ผู้พิชิต               |                                |
+knight              |  อัศวิน               |                                |
+samurai             |  ซามูไร               |                                |
+hero                |  ฮีโร่               |                                |
+king                |  ราชา               |                                |
+queen               |  ราชินี               |                                |
