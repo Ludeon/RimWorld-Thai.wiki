@@ -3,13 +3,13 @@ Word                | Translation              | Alternative                    
 suffering           |  ความอดทน               |                                |
 victory             |  ความมีชัย               |                                |
 murder              |  ฆาตกรรม               |                                |
-death               |  การตาย               |                                |
+death               |  ความตาย               |                                |
 thrusting           |  การแทง               |                                |
 power               |  อำนาจ               |                                |
 force               |  พละกำลัง               |                                |
 godlessness         |  ความไม่ศรัทธาในพระเจ้า               |                                |
 god                 |  พระเจ้า               |                                |
-pain                |  ความเจ็บ               |                                |
+pain                |  ความเจ็บปวด               |                                |
 triumph             |  ชัยชนะ               |                                |
 blood               |  เลือด               |                                |
 cash                |  เงิน               |                                |
