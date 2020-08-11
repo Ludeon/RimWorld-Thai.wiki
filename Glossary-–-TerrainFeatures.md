@@ -1,50 +1,50 @@
 Word                | Translation              | Alternative                    | Note
 --------------------|--------------------------|--------------------------------|-------------------------------------
-plain               |                 |                                |
-expanse             |                 |                                |
-grassland           |                 |                                |
-plateau             |                 |                                |
-prairie             |                 |                                |
-desert              |                 |                                |
-field               |                 |                                |
-forest              |                 |                                |
-cactus              |                 |                                |
-tree                |                 |                                |
-bush                |                 |                                |
-thicket             |                 |                                |
-bramble             |                 |                                |
-boulder             |                 |                                |
-rock                |                 |                                |
-quarry              |                 |                                |
-stone               |                 |                                |
-mountain            |                 |                                |
-hill                |                 |                                |
-mesa                |                 |                                |
-cliff               |                 |                                |
-bluff               |                 |                                |
-crag                |                 |                                |
-ridge               |                 |                                |
-valley              |                 |                                |
-canyon              |                 |                                |
-gorge               |                 |                                |
-oasis               |                 |                                |
-meadow              |                 |                                |
-cave                |                 |                                |
-river               |                 |                                |
-stream              |                 |                                |
-creek               |                 |                                |
-tributary           |                 |                                |
-brook               |                 |                                |
-delta               |                 |                                |
-inlet               |                 |                                |
-sound               |                 |                                |
-cove                |                 |                                |
-lake                |                 |                                |
-ocean               |                 |                                |
-pond                |                 |                                |
-basin               |                 |                                |
-lagoon              |                 |                                |
-pit                 |                 |                                |
-swamp               |                 |                                |
-tarpit              |                 |                                |
-mire                |                 |                                |
+plain               |  ที่ราบ               |                                |
+expanse             |  ที่กว้าง               |                                |
+grassland           |  ทุ่งหญ้า               |                                |
+plateau             |  ที่ราบสูง               |                                |
+prairie             |  ทุ่งหญ้าแพรรี               |                                |
+desert              |  ทะเลทราย               |                                |
+field               |  ทุ่งโล่ง               |                                |
+forest              |  ป่า               |                                |
+cactus              |  ตะบองเพชร               |                                |
+tree                |  ต้นไม้               |                                |
+bush                |  พุ่มไม้               |                                |
+thicket             |  ดงไม้               |                                |
+bramble             |  พุ่มหนาม               |                                |
+boulder             |  โขดหิน               |                                |
+rock                |  ก้อนหิน               |                                |
+quarry              |  เหมืองหิน               |                                |
+stone               |  หิน               |                                |
+mountain            |  ภูเขา               |                                |
+hill                |  เนิน               |                                |
+mesa                |  ภูเขายอดราบ               |                                |
+cliff               |  หน้าผา               |                                |
+bluff               |  ผาชัน               |                                |
+crag                |  หินผา               |                                |
+ridge               |  สันเขา               |                                |
+valley              |  หุบเขา               |                                |
+canyon              |  หุบเขาลึก               |                                |
+gorge               |  หุบ               |                                |
+oasis               |  โอเอซิส               |                                |
+meadow              |  ทุ่งหญ่าโล่ง               |                                |
+cave                |  ถ้ำ               |                                |
+river               |  แม่น้ำ               |                                |
+stream              |  ลำธาร               |                                |
+creek               |  ห้วย               |                                |
+tributary           |  หุบห้วย               |                                |
+brook               |  ลำห้วย               |                                |
+delta               |  สันดอน               |                                |
+inlet               |  ปากน้ำ               |                                |
+sound               |  อ่าว               |                                |
+cove                |  อ่าวเล็ก               |                                |
+lake                |  ทะเลสาบ               |                                |
+ocean               |  ทะเล               |                                |
+pond                |  บ่อน้ำ               |                                |
+basin               |  แอ่ง               |                                |
+lagoon              |  หนองน้ำ               |                                |
+pit                 |  แอ่ง               |                                |
+swamp               |  บึง               |                                |
+tarpit              |  บึงเดือด               |                                |
+mire                |  โคลนตม               |                                |
