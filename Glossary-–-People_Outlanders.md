@@ -1,74 +1,74 @@
 Word                | Translation              | Alternative                    | Note
 --------------------|--------------------------|--------------------------------|-------------------------------------
-townsman            |                 |                                |
-villager            |                 |                                |
-miller              |                 |                                |
-smith               |                 |                                |
-gunsmith            |                 |                                |
-brewer              |                 |                                |
-surgeon             |                 |                                |
-doctor              |                 |                                |
-blacksmith          |                 |                                |
-farmer              |                 |                                |
-fletcher            |                 |                                |
-thresher            |                 |                                |
-thatcher            |                 |                                |
-weaver              |                 |                                |
-explorer            |                 |                                |
-adventurer          |                 |                                |
-sightmaster         |                 |                                |
-drunkard            |                 |                                |
-writer              |                 |                                |
-author              |                 |                                |
-politician          |                 |                                |
-policeman           |                 |                                |
-priest              |                 |                                |
-cleric              |                 |                                |
-smuggler            |                 |                                |
-historian           |                 |                                |
-comedian            |                 |                                |
-baker               |                 |                                |
-housewife           |                 |                                |
-fisherman           |                 |                                |
-engineer            |                 |                                |
-builder             |                 |                                |
-teacher             |                 |                                |
-professor           |                 |                                |
-accountant          |                 |                                |
-acrobat             |                 |                                |
-clown               |                 |                                |
-actor               |                 |                                |
-secretary           |                 |                                |
-archaeologist       |                 |                                |
-artist              |                 |                                |
-astrogator          |                 |                                |
-boxer               |                 |                                |
-carpenter           |                 |                                |
-planetologist       |                 |                                |
-chemist             |                 |                                |
-hacker              |                 |                                |
-cook                |                 |                                |
-criminologist       |                 |                                |
-dancer              |                 |                                |
-dentist             |                 |                                |
-diplomat            |                 |                                |
-philosopher         |                 |                                |
-thief               |                 |                                |
-fisherman           |                 |                                |
-trader              |                 |                                |
-fortune teller      |                 |                                |
-gardener            |                 |                                |
-witch doctor        |                 |                                |
-maid                |                 |                                |
-hypnotist           |                 |                                |
-jeweler             |                 |                                |
-lawyer              |                 |                                |
-poet                |                 |                                |
-beggar              |                 |                                |
-pilot               |                 |                                |
-cowboy              |                 |                                |
-tailor              |                 |                                |
-singer              |                 |                                |
-old man             |                 |                                |
-elder               |                 |                                |
-baby                |                 |                                |
+townsman            |  ชาวเมือง               |                                |
+villager            |  ชาวบ้าน               |                                |
+miller              |  คนงานโรงสี               |                                |
+smith               |  ช่างเหล็ก               |                                |
+gunsmith            |  ช่างปืน               |                                |
+brewer              |  คนหมักเหล้า               |                                |
+surgeon             |  หมอผ่าตัด               |                                |
+doctor              |  หมอ               |                                |
+blacksmith          |  ช่างตีเหล็ก               |                                |
+farmer              |  ชาวนา               |                                |
+fletcher            |  คนทำลูกธนู               |                                |
+thresher            |  คนฟาดข้าว               |                                |
+thatcher            |  ช่างมุงหลังคา               |                                |
+weaver              |  คนทอผ้า               |                                |
+explorer            |  นักสำรวจ               |                                |
+adventurer          |  นักผจญภัย               |                                |
+sightmaster         |  เจ้ายามรักษาการณ์               |                                |
+drunkard            |  ขี้เมา               |                                |
+writer              |  นักเขียน               |                                |
+author              |  นักประพันธ์              |                                |
+politician          |  นักการเมือง               |                                |
+policeman           |  ตำรวจ               |                                |
+priest              |  บาทหลวง               |                                |
+cleric              |  นักบวช               |                                |
+smuggler            |  ผู้ลักลอบ               |                                |
+historian           |  นักประวัติศาสตร์               |                                |
+comedian            |  ตลก               |                                |
+baker               |  คนทำขนมปัง               |                                |
+housewife           |  แม่บ้าน               |                                |
+fisherman           |  ชาวประมง               |                                |
+engineer            |  วิศวกร               |                                |
+builder             |  ช่างก่อสร้าง               |                                |
+teacher             |  ครู               |                                |
+professor           |  อาจารย์               |                                |
+accountant          |  นักบัญชี               |                                |
+acrobat             |  นักกายกรรม               |                                |
+clown               |  ตัวตลก               |                                |
+actor               |  นักแสดง               |                                |
+secretary           |  เลขานุการ               |                                |
+archaeologist       |  นักโบราณคดี               |                                |
+artist              |  ศิลปิน               |                                |
+astrogator          |  โหราจารย์               |                                |
+boxer               |  นักมวย               |                                |
+carpenter           |  ช่างไม้               |                                |
+planetologist       |  นักดาวเคราะห์วิทยา               |                                |
+chemist             |  นักเคมี               |                                |
+hacker              |  แฮกเกอร์               |                                |
+cook                |  คนทำอาหาร               |                                |
+criminologist       |  นักอาชญาวิทยา               |                                |
+dancer              |  นักเต้น               |                                |
+dentist             |  หมอฟัน               |                                |
+diplomat            |  นักการทูต               |                                |
+philosopher         |  นักปราชญ์               |                                |
+thief               |  โจร               |                                |
+fisherman           |  ชาวประมง               |                                |
+trader              |  ผู้ค้า               |                                |
+fortune teller      |  หมอดู               |                                |
+gardener            |  คนทำสวน               |                                |
+witch doctor        |  หมอผี               |                                |
+maid                |  สาวใช้               |                                |
+hypnotist           |  นักสะกดจิต               |                                |
+jeweler             |  ช่างเพชร               |                                |
+lawyer              |  ทนายความ               |                                |
+poet                |  กวี               |                                |
+beggar              |  ขอทาน               |                                |
+pilot               |  นักบิน               |                                |
+cowboy              |  คาวบอย               |                                |
+tailor              |  ช่างตัดเสื้อ               |                                |
+singer              |  นักร้อง               |                                |
+old man             |  ชายแก่               |                                |
+elder               |  ผู้อาวุโส               |                                |
+baby                |  เด็กทารก               |                                |
