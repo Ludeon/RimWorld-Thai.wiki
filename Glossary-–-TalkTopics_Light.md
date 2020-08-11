@@ -1,69 +1,69 @@
 Word                   | Translation              | Alternative                    | Note
 -----------------------|--------------------------|--------------------------------|-------------------------------------
-the weather            |  สภาพอากาศซีเรียลอาหารเช้าอาหารเช้าอาหารเย็นอาหารเวลาพักเที่ยงนิสัยการกินอาหารเค็มอาหารหวานอาหารคาวอาหารขมทรงผมโปรดเสื้อผ้าโปรดทรงผมแฟชั่นเครื่องสำอางหนวดเครางานจิปาถะเกมเด็กเล่นความบันเทิงเกมวันเกิดลูกโป่งความเมาไปเมาปาร์ตี้ลาพักร้อนคนสวย ๆคนตัวอ้วน ๆคนตัวสูง ๆคนตัวเตี้ย ๆของชอบทำให้รู้สึกผิดอ้วกกินว่ายน้ำกีฬาชายหาดสัตว์สัตว์น่ารักสัตว์ตัวอ้วน ๆสัตว์เลี้ยงของชวนโมโหความน่ารำคาญในชีวิตซักผ้าเหงื่อแบกของทำความสะอาดการกินไม่ใช้โต๊ะเฟอร์นิเจอร์สบาย ๆอาหารอย่างดีอาหารฟุ่มเฟือยอาหารแห้งเกือกม้านันทนาการคนรักร่วมรักรากรักษ์ผ่าตัดพลาดอ้วกเกมกระดานเกมคอมพิวเตอร์โทรทัศน์โป๊กเกอร์บิลเลียดยานอวกาศมนุษย์ต่างพันธุ์               |                                |
-breakfast cereal       |                 |                                |
-breakfast              |                 |                                |
-dinner                 |                 |                                |
-food                   |                 |                                |
-lunchtime              |                 |                                |
-eating habits          |                 |                                |
-salty foods            |                 |                                |
-sweet foods            |                 |                                |
-savory foods           |                 |                                |
-bitter foods           |                 |                                |
-favorite haircuts      |                 |                                |
-favorite clothes       |                 |                                |
-hairstyles             |                 |                                |
-fashion                |                 |                                |
-makeup                 |                 |                                |
-beards                 |                 |                                |
-facial hair            |                 |                                |
-odd jobs               |                 |                                |
-kids' games            |                 |                                |
-entertainment          |                 |                                |
-games                  |                 |                                |
-birthdays              |                 |                                |
-balloons               |                 |                                |
-drunkenness            |                 |                                |
-getting drunk          |                 |                                |
-parties                |                 |                                |
-vacations              |                 |                                |
-beautiful people       |                 |                                |
-fat people             |                 |                                |
-tall people            |                 |                                |
-short people           |                 |                                |
-guilty pleasures       |                 |                                |
-vomiting               |                 |                                |
-eating                 |                 |                                |
-swimming               |                 |                                |
-sports                 |                 |                                |
-beaches                |                 |                                |
-animals                |                 |                                |
-cute animals           |                 |                                |
-fat animals            |                 |                                |
-pets                   |                 |                                |
-pet peeves             |                 |                                |
-life's annoyances      |                 |                                |
-laundry                |                 |                                |
-sweating               |                 |                                |
-hauling                |                 |                                |
-cleaning               |                 |                                |
-eating without tables  |                 |                                |
-comfortable furniture  |                 |                                |
-fine meals             |                 |                                |
-lavish meals           |                 |                                |
-pemmican               |                 |                                |
-horseshoes             |                 |                                |
-recreation             |                 |                                |
-lovers                 |                 |                                |
-lovin'                 |                 |                                |
-healroot               |                 |                                |
-botched surgeries      |                 |                                |
-vomiting               |                 |                                |
-board games            |                 |                                |
-computer games         |                 |                                |
-television             |                 |                                |
-poker                  |                 |                                |
-billiards              |                 |                                |
-spaceships             |                 |                                |
-xenohumans             |                 |                                |
+the weather            |  สภาพอากาศ               |                                |
+breakfast cereal       |  ซีเรียลอาหารเช้า               |                                |
+breakfast              |  อาหารเช้า               |                                |
+dinner                 |  อาหารเย็น               |                                |
+food                   |  อาหาร               |                                |
+lunchtime              |  เวลาพักเที่ยง               |                                |
+eating habits          |  นิสัยการกิน               |                                |
+salty foods            |  อาหารเค็ม               |                                |
+sweet foods            |  อาหารหวาน               |                                |
+savory foods           |  อาหารคาว               |                                |
+bitter foods           |  อาหารขม               |                                |
+favorite haircuts      |  ทรงผมโปรด               |                                |
+favorite clothes       |  เสื้อผ้าโปรด               |                                |
+hairstyles             |  ทรงผม               |                                |
+fashion                |  แฟชั่น               |                                |
+makeup                 |  เครื่องสำอาง               |                                |
+beards                 |  หนวด               |                                |
+facial hair            |  เครา               |                                |
+odd jobs               |  งานจิปาถะ               |                                |
+kids' games            |  เกมเด็กเล่น               |                                |
+entertainment          |  ความบันเทิง               |                                |
+games                  |  เกม               |                                |
+birthdays              |  วันเกิด               |                                |
+balloons               |  ลูกโป่ง               |                                |
+drunkenness            |  ความเมา               |                                |
+getting drunk          |  ไปเมา               |                                |
+parties                |  ปาร์ตี้               |                                |
+vacations              |  ลาพักร้อน               |                                |
+beautiful people       |  คนสวย ๆ               |                                |
+fat people             |  คนตัวอ้วน ๆ               |                                |
+tall people            |  คนตัวสูง ๆ               |                                |
+short people           |  คนตัวเตี้ย ๆ               |                                |
+guilty pleasures       |  ของชอบที่ทำให้รู้สึกผิด               |                                |
+vomiting               |  อ้วก               |                                |
+eating                 |  กิน               |                                |
+swimming               |  ว่ายน้ำ               |                                |
+sports                 |  กีฬา               |                                |
+beaches                |  ชายหาด               |                                |
+animals                |  สัตว์               |                                |
+cute animals           |  สัตว์น่ารัก               |                                |
+fat animals            |  สัตว์ตัวอ้วน ๆ               |                                |
+pets                   |  สัตว์เลี้ยง               |                                |
+pet peeves             |  ของชวนโมโห               |                                |
+life's annoyances      |  ความน่ารำคาญในชีวิต               |                                |
+laundry                |  ซักผ้า               |                                |
+sweating               |  เหงื่อ               |                                |
+hauling                |  แบกของ               |                                |
+cleaning               |  ทำความสะอาด               |                                |
+eating without tables  |  การกินไม่ใช้โต๊ะ               |                                |
+comfortable furniture  |  เฟอร์นิเจอร์สบาย ๆ               |                                |
+fine meals             |  อาหารอย่างดี               |                                |
+lavish meals           |  อาหารฟุ่มเฟือย               |                                |
+pemmican               |  อาหารแห้ง               |                                |
+horseshoes             |  เกือกม้า               |                                |
+recreation             |  นันทนาการ               |                                |
+lovers                 |  คนรัก               |                                |
+lovin'                 |  ร่วมรัก               |                                |
+healroot               |  รากรักษ์               |                                |
+botched surgeries      |  ผ่าตัดพลาด               |                                |
+vomiting               |  อ้วก               |                                |
+board games            |  เกมกระดาน               |                                |
+computer games         |  เกมคอมพิวเตอร์               |                                |
+television             |  โทรทัศน์               |                                |
+poker                  |  โป๊กเกอร์               |                                |
+billiards              |  บิลเลียด               |                                |
+spaceships             |  ยานอวกาศ               |                                |
+xenohumans             |  มนุษย์ต่างพันธุ์               |                                |
