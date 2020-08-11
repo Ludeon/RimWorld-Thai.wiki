@@ -118,15 +118,15 @@ animal sexuality                   |  พฤติกรรมทางเพศ
 self-replicating machines          |  เครื่องจักรที่สร้างตนเองซ้ำได้               |                                |
 generation ships                   |  ยานชั่วรุ่น               |                                |
 Von Neumann probes                 |  ยานฟอนนอยมันน์               |                                |
-archotechnology                    |  เทคโนโลยีอาร์โคเทค เหล่าอาร์โคเทค เอไอระดับเพอร์โซนา ระบบขับเคลื่อน จอห์นสัน-ทานากะ ออร์โดฮิสทอเรีย โลกเก่า โลกริม โลกแกน คริปโตสลีป สุสานคริปโตสลีป เมคคานอยด์ การกินคน               |                                |
-archotechs                         |                 |                                |
-AI personas                        |                 |                                |
-the Johnson-Tanaka drive           |                 |                                |
-the Ordo Historia                  |                 |                                |
-old Earth                          |                 |                                |
-rim worlds                         |                 |                                |
-core worlds                        |                 |                                |
-cryptosleep                        |                 |                                |
-cryptosleep tombs                  |                 |                                |
-mechanoids                         |                 |                                |
-cannibalism                        |                 |                                |
+archotechnology                    |  เทคโนโลยีอาร์โคเทค               |                                |
+archotechs                         |  เหล่าอาร์โคเทค               |                                |
+AI personas                        |  เอไอระดับเพอร์โซนา               |                                |
+the Johnson-Tanaka drive           |  ระบบขับเคลื่อน จอห์นสัน-ทานากะ               |                                |
+the Ordo Historia                  |  ออร์โดฮิสทอเรีย               |                                |
+old Earth                          |  โลกเก่า               |                                |
+rim worlds                         |  โลกริม               |                                |
+core worlds                        |  โลกแกน               |                                |
+cryptosleep                        |  คริปโตสลีป               |                                |
+cryptosleep tombs                  |  สุสานคริปโตสลีป               |                                |
+mechanoids                         |  เมคคานอยด์               |                                |
+cannibalism                        |  การกินคน               |                                |
