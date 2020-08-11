@@ -44,5 +44,5 @@ bomb                |  ระเบิด               |                       
 nuke                |  นุก               |                                |
 landmine            |  กับระเบิด               |                                |
 grenade             |  ระเบิดมือ               |                                |
-missile             |  ขีปนาวุธ               |                                |
+missile             |  ขีปนาวุธ               |  มิสไซล์                              |
 rocket              |  จรวด               |                                |
