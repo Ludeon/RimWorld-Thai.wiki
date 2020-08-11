@@ -1,43 +1,43 @@
 Word                               | Translation              | Alternative                    | Note
 -----------------------------------|--------------------------|--------------------------------|-------------------------------------
-childhood                          |                 |                                |
-childhood fears                    |                 |                                |
-childhood loves                    |                 |                                |
-childhood experiences              |                 |                                |
-life                               |                 |                                |
-life challenges                    |                 |                                |
-life's rewards                     |                 |                                |
-life memories                      |                 |                                |
-life goals                         |                 |                                |
-life regrets                       |                 |                                |
-life stresses                      |                 |                                |
-the disappointment of life         |                 |                                |
-the pointlessless of life          |                 |                                |
-the randomness of life             |                 |                                |
-hope                               |                 |                                |
-maturity                           |                 |                                |
-adulthood                          |                 |                                |
-children                           |                 |                                |
-fear                               |                 |                                |
-nightmares                         |                 |                                |
-success                            |                 |                                |
-the morality of poverty            |                 |                                |
-the morality of wealth             |                 |                                |
-death                              |                 |                                |
-death's inevitability              |                 |                                |
-death's release                    |                 |                                |
-life after death                   |                 |                                |
-dead loved ones                    |                 |                                |
-absent friends                     |                 |                                |
-charity                            |                 |                                |
-philanthropism                     |                 |                                |
-aiding the downtrodden             |                 |                                |
-helping the sick                   |                 |                                |
-helping the poor                   |                 |                                |
-aliens                             |                 |                                |
-alien contact                      |                 |                                |
-alien conspiracies                 |                 |                                |
-the absence of aliens              |                 |                                |
+childhood                          |  วัยเด็ก               ทฤษฎีสมคบคิดรัฐบาล ทฤษฎีสมคบคิดศาสนา ดวงดาว ดาวเคราะห์อื่น ดาวเคราะห์นี้ ขนาดของเอกภพ อายุของเอกภพ ชะตาของเอกภพ ความแพร่หลายของมนุษย์ในเอกภพ บรรพนิยม การต่อต้านเทคโนโลยี เทคโนโลยี ปัญญาจักรกล ปัญญาประดิษฐ์ เทคโนโลยีคอมพิวเตอร์ เทคโนโลยีอาวุธสงคราม สังคม ศีลธรรม อิสรภาพ กฏหมาย รัฐบาล สิทธิ ประวัติศาสตร์ ความหวาดกลัว การก่อการร้าย การเมือง เกียรติยศ ปัญหาสังคม ตลาด เสรีภาพ อำนาจนิยม อนาธิปไตย ความอยุติธรรม ความยุติธรรม ความจริง เผ่าชนนิยม ความชอบภายในกลุ่ม ปรัชญา ความเป็นจริง วัฒนธรรม ความแตกต่างทางวัฒนธรรม ความผวาวัฒนธรรม ธรรมชาติของมนุษย์ มนุษยชาติ ศาสนา ความหมายของชีวิต เอกลักษณ์ นิรันดร ทฤษฎีเอกนิยม  ญาณวิทยา ความซื่อสัตย์ เสรีภาพในการพูด ความเป็นชาติพันธุ์ เสรีนิยม ความเจ็บปวดที่หลีกเลี่ยงไม่ได้ ธรรมชาติของความรู้ ธรรมชาติของอารมณ์ พรหมลิขิต โชคชะตาของมนุษยชาติ โชคชะตาของเอกภพ ศิลปะ ขบวนการทางศิลปะ ความทะเยอทะยานในงานศิลป์ สุนทรียภาพมนุษย์ สัญชาตญาณทางศิลปะ ประวัติศาสตร์ศิลป์วิทยา เพศสภาพ ความรัก ความรักใคร่ ความคลั่งไคล้ทางเพศเฉพาะจุด ศีลธรรมทางเพศ ความเป็นชาย ความเป็นหญิง การยั่วยวน เซ็กส์ พฤติกรรมทางเพศของสัตว์ เครื่องจักรที่สร้างตนเองซ้ำได้ ยานชั่วรุ่น ยานฟอนนอยมันน์ เทคโนโลยีอาร์โคเทค เหล่าอาร์โคเทค เอไอระดับเพอร์โซนา ระบบขับเคลื่อน จอห์นสัน-ทานากะ ออร์โดฮิสทอเรีย โลกเก่า โลกริม โลกแกน คริปโตสลีป สุสานคริปโตสลีป เมคคานอยด์ การกินคน               |                                |
+childhood fears                    |  ความกลัวในวัยเด็ก               |                                |
+childhood loves                    |  คนที่แอบชอบในวัยเด็ก               |                                |
+childhood experiences              |  ประสบการณ์ในวัยเด็ก               |                                |
+life                               |  ชีวิต               |                                |
+life challenges                    |  ปัญหาชีวิต               |                                |
+life's rewards                     |  รางวัลชีวิต               |                                |
+life memories                      |  ความทรงจำของชีวิต               |                                |
+life goals                         |  เป้าหมายชีวิต               |                                |
+life regrets                       |  ความเสียใจในชีวิต               |                                |
+life stresses                      |  ความเครียดในชีวิต               |                                |
+the disappointment of life         |  ความผิดหวังในชีวิต               |                                |
+the pointlessless of life          |  ความไร้จุดหมายของชีวิต                |                                |
+the randomness of life             |  ความปั่นป่วนของชีวิต               |                                |
+hope                               |  ความหวัง               |                                |
+maturity                           |  วุฒิภาวะ               |                                |
+adulthood                          |  ความเป็นผู้ใหญ่               |                                |
+children                           |  เด็ก ๆ               |                                |
+fear                               |  ความกลัว               |                                |
+nightmares                         |  ฝันร้าย               |                                |
+success                            |  ความสำเร็จ               |                                |
+the morality of poverty            |  หลักศีลธรรมของความยากจน               |                                |
+the morality of wealth             |  หลักศีลธรรมของความมั่งคั่ง               |                                |
+death                              |  ความตาย               |                                |
+death's inevitability              |  ความตายที่หนีไม่พ้น               |                                |
+death's release                    |  การปลดปล่อยของความตาย               |                                |
+life after death                   |  ชีวิตหลังความตาย               |                                |
+dead loved ones                    |  คนรักที่ตายไปแล้ว               |                                |
+absent friends                     |  เพื่อนที่หายไป               |                                |
+charity                            |  การกุศล               |                                |
+philanthropism                     |  ความใจบุญสุนทาน               |                                |
+aiding the downtrodden             |  การช่วยเหลือคนถูกกดขี่               |                                |
+helping the sick                   |  การช่วยเหลือคนเจ็บป่วย               |                                |
+helping the poor                   |  การช่วยเหลือคนยากไร้               |                                |
+aliens                             |  เอเลี่ยน               |                                |
+alien contact                      |  การติดต่อกับเอเลี่ยน               |                                |
+alien conspiracies                 |  ทฤษฎีสมคบคิดเอเลี่ยน               |                                |
+the absence of aliens              |  การที่ไม่มีเอเลี่ยน               |                                |
 government conspiracies            |                 |                                |
 religious conspiracies             |                 |                                |
 the stars                          |                 |                                |
@@ -87,7 +87,7 @@ the meaning of life                |                 |                          
 identity                           |                 |                                |
 eternity                           |                 |                                |
 monism                             |                 |                                |
-dualism                            |                 |                                |
+dualism                            |  ทฤษฎีทวินิยม               |                                |
 epistemology                       |                 |                                |
 honesty                            |                 |                                |
 freedom of speech                  |                 |                                |
