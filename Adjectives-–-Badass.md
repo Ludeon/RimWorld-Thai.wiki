@@ -1,39 +1,39 @@
 Word                | Translation              | Alternative                    | Note
 --------------------|--------------------------|--------------------------------|-------------------------------------
-notorious           |                 |                                |
-deadly              |                 |                                |
-deep                |                 |                                |
-poison              |                 |                                |
-jagged              |                 |                                |
-loyal               |                 |                                |
-unstoppable         |                 |                                |
-animal              |                 |                                |
-bloody              |                 |                                |
-stonefaced          |                 |                                |
-ghostface           |                 |                                |
-suicidal            |                 |                                |
-manic               |                 |                                |
-crazy               |                 |                                |
-wild                |                 |                                |
-burning             |                 |                                |
-murderous           |                 |                                |
-fearful             |                 |                                |
-terrifying          |                 |                                |
-smoky               |                 |                                |
-nutty               |                 |                                |
-killer              |                 |                                |
-dark                |                 |                                |
-furious             |                 |                                |
-angry               |                 |                                |
-savage              |                 |                                |
-blank               |                 |                                |
-emotionless         |                 |                                |
-mindless            |                 |                                |
-awesome             |                 |                                |
-epic                |                 |                                |
-murderous           |                 |                                |
-supreme             |                 |                                |
-extreme             |                 |                                |
-mad                 |                 |                                |
-sharp               |                 |                                |
-bladed              |                 |                                |
+notorious           |  ดังกระฉ่อน               |                                |
+deadly              |  อันตราย               |                                |
+deep                |  ลึกซึ้ง               |                                |
+poison              |  พิษ               |                                |
+jagged              |  ฟันปลา               |                                |
+loyal               |  ภักดี               |                                |
+unstoppable         |  ไม่ท้อถอย               |                                |
+animal              |  สัตว์               |                                |
+bloody              |  เลือด               |                                |
+stonefaced          |  หน้านิ่ง               |                                |
+ghostface           |  หน้าผี               |                                |
+suicidal            |  พร้อมตาย               |                                |
+manic               |  คลั่ง               |                                |
+crazy               |  บ้า               |                                |
+wild                |  เถื่อน               |                                |
+burning             |  ไหม้               |                                |
+murderous           |  ฆาต               |                                |
+fearful             |  น่ากลัว               |                                |
+terrifying          |  น่าหวาดหวั่น               |                                |
+smoky               |  ควัน               |                                |
+nutty               |  เพี้ยน               |                                |
+killer              |  นักฆ่า               |                                |
+dark                |  มืด               |                                |
+furious             |  เกรี้ยวกราด               |                                |
+angry               |  โกรธ               |                                |
+savage              |  โหดร้าย               |                                |
+blank               |  ว่างเปล่า               |                                |
+emotionless         |  ไร้อารมณ์               |                                |
+mindless            |  ไร้สติ               |                                |
+awesome             |  สุดยอด               |                                |
+epic                |  ยิ่งใหญ่               |                                |
+murderous           |  ฆ่าฟัน               |                                |
+supreme             |  สูงสุด               |                                |
+extreme             |  สุดขีด               |                                |
+mad                 |  บ้าคลั่ง               |                                |
+sharp               |  เฉียบแหลม               |                                |
+bladed              |  ติดใบมีด               |                                |
