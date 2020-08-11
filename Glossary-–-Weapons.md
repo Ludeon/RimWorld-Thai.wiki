@@ -1,48 +1,48 @@
 Word                | Translation              | Alternative                    | Note
 --------------------|--------------------------|--------------------------------|-------------------------------------
-dagger              |                 |                                |
-blade               |                 |                                |
-shiv                |                 |                                |
-razor               |                 |                                |
-scythe              |                 |                                |
-sickle              |                 |                                |
-sword               |                 |                                |
-sabre               |                 |                                |
-rapier              |                 |                                |
-claymore            |                 |                                |
-scimitar            |                 |                                |
-spear               |                 |                                |
-pike                |                 |                                |
-ikwa                |                 |                                |
-lance               |                 |                                |
-bayonet             |                 |                                |
-javelin             |                 |                                |
-axe                 |                 |                                |
-tomahawk            |                 |                                |
-hatchet             |                 |                                |
-whip                |                 |                                |
-saw                 |                 |                                |
-club                |                 |                                |
-hammer              |                 |                                |
-sledgehammer        |                 |                                |
-mace                |                 |                                |
-knuckleduster       |                 |                                |
-gauntlet            |                 |                                |
-dart                |                 |                                |
-arrow               |                 |                                |
-crossbow            |                 |                                |
-bow                 |                 |                                |
-gun                 |                 |                                |
-pistol              |                 |                                |
-rifle               |                 |                                |
-shotgun             |                 |                                |
-revolver            |                 |                                |
-cannon              |                 |                                |
-mortar              |                 |                                |
-howitzer            |                 |                                |
-bomb                |                 |                                |
-nuke                |                 |                                |
-landmine            |                 |                                |
-grenade             |                 |                                |
-missile             |                 |                                |
-rocket              |                 |                                |
+dagger              |  มีดสั้น               |                                |
+blade               |  ใบมีด               |                                |
+shiv                |  มีดทำมือ               |                                |
+razor               |  มีดโกน               |                                |
+scythe              |  เคียวด้ามยาว               |                                |
+sickle              |  เคียว               |                                |
+sword               |  ดาบ               |                                |
+sabre               |  กระบี่               |                                |
+rapier              |  เรเปียร์               |                                |
+claymore            |  ดาบสองมือ               |                                |
+scimitar            |  ดาบโค้ง               |                                |
+spear               |  หอก               |                                |
+pike                |  หอกยาว               |                                |
+ikwa                |  หอกสั้น               |                                |
+lance               |  ทวน               |                                |
+bayonet             |  มีดปลายปืน               |                                |
+javelin             |  หลาว               |                                |
+axe                 |  ขวาน               |                                |
+tomahawk            |  ขวานโทมาฮอก               |                                |
+hatchet             |  ขวานเล็ก               |                                |
+whip                |  แส้               |                                |
+saw                 |  เลื่อย               |                                |
+club                |  กระบอง               |                                |
+hammer              |  ค้อน               |                                |
+sledgehammer        |  ค้อนทุบหิน               |                                |
+mace                |  กระบองลูกตุ้ม               |                                |
+knuckleduster       |  สนับมือ               |                                |
+gauntlet            |  นวม               |                                |
+dart                |  ลูกดอก               |                                |
+arrow               |  ลูกธนู               |                                |
+crossbow            |  หน้าไม้               |                                |
+bow                 |  ธนู               |                                |
+gun                 |  ปืน               |                                |
+pistol              |  ปืนพก               |                                |
+rifle               |  ปืนไรเฟิล               |                                |
+shotgun             |  ปืนลูกซอง               |                                |
+revolver            |  ปืนลูกโม่               |                                |
+cannon              |  ปืนใหญ่               |                                |
+mortar              |  ปืนครก               |                                |
+howitzer            |  ปืนใหญ่ฮาวอิตเซอร์               |                                |
+bomb                |  ระเบิด               |                                |
+nuke                |  นุก               |                                |
+landmine            |  กับระเบิด               |                                |
+grenade             |  ระเบิดมือ               |                                |
+missile             |  ขีปนาวุธ               |                                |
+rocket              |  จรวด               |                                |
