@@ -5,7 +5,7 @@ despair             |  ความสิ้นหวัง               |     
 loss                |  ความสูญเสีย               |                                |
 depression          |  ความสะเทือนใจ               |                                |
 emptiness           |  ความว่างเปล่า               |                                |
-solitude            |  ความโดดเดี่ยว               |                                |
+solitude            |  ความสันโดษ               |                                |
 distance            |  ความห่างไกล               |                                |
 nearness            |  ความใกล้ชิด               |                                |
 thought             |  ความคิดถึง               |                                |
