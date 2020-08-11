@@ -1,31 +1,31 @@
 Word                | Translation              | Alternative                    | Note
 --------------------|--------------------------|--------------------------------|-------------------------------------
-sad                 |                 |                                |
-despairing          |                 |                                |
-depressed           |                 |                                |
-empty               |                 |                                |
-solitary            |                 |                                |
-distant             |                 |                                |
-contemplative       |                 |                                |
-mindful             |                 |                                |
-lonely              |                 |                                |
-isolated            |                 |                                |
-silent              |                 |                                |
-detached            |                 |                                |
-lonesome            |                 |                                |
-quiet               |                 |                                |
-desolated           |                 |                                |
-destroyed           |                 |                                |
-devastated          |                 |                                |
-exhausted           |                 |                                |
-defeated            |                 |                                |
-dead                |                 |                                |
-desirous            |                 |                                |
-seductive           |                 |                                |
-needy               |                 |                                |
-indebted            |                 |                                |
-hard                |                 |                                |
-helpless            |                 |                                |
-scarce              |                 |                                |
-thirsty             |                 |                                |
-hungry              |                 |                                |
+sad                 |  เศร้า               |                                |
+despairing          |  สิ้นหวัง               |                                |
+depressed           |  สะเทือนใจ               |                                |
+empty               |  ว่างเปล่า               |                                |
+solitary            |  สันโดษ               |                                |
+distant             |  ห่างไกล               |                                |
+contemplative       |  ใคร่ครวญ               |                                |
+mindful             |  สนใจ               |                                |
+lonely              |  เงียบเหงา               |                                |
+isolated            |  โดดเดี่ยว               |                                |
+silent              |  เงียบ               |                                |
+detached            |  วางเฉย               |                                |
+lonesome            |  อ้างว้าง               |                                |
+quiet               |  เยือกเย็น               |                                |
+desolated           |  เปล่าเปลี่ยว               |                                |
+destroyed           |  โดนทำลาย               |                                |
+devastated          |  โดนล้างผลาญ               |                                |
+exhausted           |  เหน็ดเหนื่อย               |                                |
+defeated            |  พ่ายแพ้               |                                |
+dead                |  ตาย               |                                |
+desirous            |  ปรารถนา               |                                |
+seductive           |  ยั่วยวน               |                                |
+needy               |  ขัดสน               |                                |
+indebted            |  เป็นหนี้บุญคุณ               |                                |
+hard                |  ยากเข็ญ               |                                |
+helpless            |  หมดหนทาง               |                                |
+scarce              |  ขาดแคลน               |                                |
+thirsty             |  กระหาย               |                                |
+hungry              |  หิวโหย               |                                |
