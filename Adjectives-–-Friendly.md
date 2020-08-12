@@ -1,42 +1,42 @@
 Word                | Translation              | Alternative                    | Note
 --------------------|--------------------------|--------------------------------|-------------------------------------
-friendly            |                 |                                |
-affectionate        |                 |                                |
-amiable             |                 |                                |
-amicable            |                 |                                |
-beneficial          |                 |                                |
-chummy              |                 |                                |
-cordial             |                 |                                |
-familiar            |                 |                                |
-helpful             |                 |                                |
-neighborly          |                 |                                |
-peaceful            |                 |                                |
-receptive           |                 |                                |
-sympathetic         |                 |                                |
-welcoming           |                 |                                |
-kind                |                 |                                |
-sociable            |                 |                                |
-tender              |                 |                                |
-benevolent          |                 |                                |
-benign              |                 |                                |
-civil               |                 |                                |
-comradely           |                 |                                |
-fond                |                 |                                |
-genial              |                 |                                |
-kindly              |                 |                                |
-peaceable           |                 |                                |
-solicitous          |                 |                                |
-approachable        |                 |                                |
-courteous           |                 |                                |
-gentle              |                 |                                |
-pleasant            |                 |                                |
-polite              |                 |                                |
-considerate         |                 |                                |
-diplomatic          |                 |                                |
-gracious            |                 |                                |
-respectful          |                 |                                |
-thoughtful          |                 |                                |
-attentive           |                 |                                |
-tactful             |                 |                                |
-gallant             |                 |                                |
-indulgent           |                 |                                |
+friendly            |  เป็นมิตร               |                                |
+affectionate        |  รักใคร่               |                                |
+amiable             |  เป็นกันเอง               |                                |
+amicable            |  กลมเกลียวกัน               |                                |
+beneficial          |  คอยเป็นประโยชน์               |                                |
+chummy              |  สนิทสนมกัน               |                                |
+cordial             |  จริงใจ               |                                |
+familiar            |  คุ้นเคย               |                                |
+helpful             |  คอยช่วยเหลือ               |                                |
+neighborly          |  มีมิตรไมตรีจิต               |                                |
+peaceful            |  สงบ               |                                |
+receptive           |  เปิดกว้าง               |                                |
+sympathetic         |  เห็นอกเห็นใจ               |                                |
+welcoming           |  เปิดรับ               |                                |
+kind                |  ใจดี               |                                |
+sociable            |  ชอบเข้าสังคม               |                                |
+tender              |  นุ่มนวล               |                                |
+benevolent          |  มีเมตตา               |                                |
+benign              |  กรุณา               |                                |
+civil               |  เรียบร้อย               |                                |
+comradely           |  เป็นสหาย               |                                |
+fond                |  ติดอกติดใจ               |                                |
+genial              |  ร่าเริง               |                                |
+kindly              |  ใจอารี               |                                |
+peaceable           |  รักสงบ               |                                |
+solicitous          |  คอยเป็นห่วง               |                                |
+approachable        |  เข้าถึงง่าย               |                                |
+courteous           |  นอบน้อม               |                                |
+gentle              |  อ่อนโยน               |                                |
+pleasant            |  น่าคบ               |                                |
+polite              |  สุภาพ               |                                |
+considerate         |  เห็นใจ               |                                |
+diplomatic          |  ต่อรองเก่ง               |                                |
+gracious            |  สง่างาม               |                                |
+respectful          |  มีความเคารพ               |                                |
+thoughtful          |  ช่างคิด               |                                |
+attentive           |  ใส่ใจ               |                                |
+tactful             |  มีไหวพริบ               |                                |
+gallant             |  กล้าหาญ               |                                |
+indulgent           |  ยอมตามใจ               |                                |
