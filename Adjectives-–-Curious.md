@@ -1,0 +1,19 @@
+Word                | Translation              | Alternative                    | Note
+--------------------|--------------------------|--------------------------------|-------------------------------------
+great               |                 |                                |
+natural             |                 |                                |
+idle                |                 |                                |
+insatiable          |                 |                                |
+intense             |                 |                                |
+lively              |                 |                                |
+greatest            |                 |                                |
+simple              |                 |                                |
+genuine             |                 |                                |
+pure                |                 |                                |
+exciting            |                 |                                |
+strange             |                 |                                |
+universal           |                 |                                |
+boundless           |                 |                                |
+immense             |                 |                                |
+laudable            |                 |                                |
+endless             |                 |                                |
