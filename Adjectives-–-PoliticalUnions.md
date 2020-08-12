@@ -1,56 +1,56 @@
 Word                | Translation              | Alternative                    | Note
 --------------------|--------------------------|--------------------------------|-------------------------------------
-democratic          |                 |                                |
-national            |                 |                                |
-republican          |                 |                                |
-soverign            |                 |                                |
-essential           |                 |                                |
-free                |                 |                                |
-traveling           |                 |                                |
-republican          |                 |                                |
-pan-global          |                 |                                |
-constitutional      |                 |                                |
-documented          |                 |                                |
-eternal             |                 |                                |
-egalatarian         |                 |                                |
-equal               |                 |                                |
-friendly            |                 |                                |
-individualistic     |                 |                                |
-independent         |                 |                                |
-nonpartisan         |                 |                                |
-autarchic           |                 |                                |
-nonaligned          |                 |                                |
-separated           |                 |                                |
-libertarian         |                 |                                |
-self-ruling         |                 |                                |
-self-governing      |                 |                                |
-self-determining    |                 |                                |
-uncontrolled        |                 |                                |
-kingless            |                 |                                |
-agreed              |                 |                                |
-popular             |                 |                                |
-populist            |                 |                                |
-people's            |                 |                                |
-common              |                 |                                |
-communal            |                 |                                |
-liberal             |                 |                                |
-social              |                 |                                |
-conservative        |                 |                                |
-principled          |                 |                                |
-moral               |                 |                                |
-people's            |                 |                                |
-man's               |                 |                                |
-manifest            |                 |                                |
-orderly             |                 |                                |
-autonomous          |                 |                                |
-non-technologist    |                 |                                |
-humanlike           |                 |                                |
-humanitarian        |                 |                                |
-organic             |                 |                                |
-strong              |                 |                                |
-secure              |                 |                                |
-complete            |                 |                                |
-planet's            |                 |                                |
-planetary           |                 |                                |
-world               |                 |                                |
-world's             |                 |                                |
+democratic          |  ประชาธิปไตย               |                                |
+national            |  ชาตินิยม               |                                |
+republican          |  สาธารณรัฐ               |                                |
+soverign            |  กษัตริย์               |                                |
+essential           |  จำเป็น               |                                |
+free                |  อิสระ               |                                |
+traveling           |  เดินทาง               |                                |
+republican          |  สาธารณรัฐ               |                                |
+pan-global          |  ทั้งโลก               |                                |
+constitutional      |  รัฐธรรมนูญ               |                                |
+documented          |  ตามเอกสาร               |                                |
+eternal             |  นิรันดร               |                                |
+egalatarian         |  สมภาคนิยม               |                                |
+equal               |  เสมอภาค               |                                |
+friendly            |  เป็นมิตร               |                                |
+individualistic     |  เอกัตถบุคคล               |                                |
+independent         |  เป็นเอกราช               |                                |
+nonpartisan         |  ไม่ลำเอียง               |                                |
+autarchic           |  อัตตาธิปไตย               |                                |
+nonaligned          |  ไม่ฝักใฝ่ฝ่ายใด               |                                |
+separated           |  แยกออกมา               |                                |
+libertarian         |  อิสรนิยม               |                                |
+self-ruling         |  ปกครองเอง               |                                |
+self-governing      |  รักษาเอง               |                                |
+self-determining    |  กำหนดเอง               |                                |
+uncontrolled        |  ไม่มีควบคุม               |                                |
+kingless            |  ไร้กษัตริย์              |                                |
+agreed              |  เห็นพ้อง               |                                |
+popular             |  ประชา               |                                |
+populist            |  ประชานิยม               |                                |
+people's            |  ประชาชน               |                                |
+common              |  สามัญ               |                                |
+communal            |  สาธารณะ               |                                |
+liberal             |  เสรีนิยม               |                                |
+social              |  สังคมนิยม               |                                |
+conservative        |  อนุรักษ์นิยม               |                                |
+principled          |  ตามกฎหลักการ               |                                |
+moral               |  ตามหลักศีลธรรม               |                                |
+people's            |  ของประชาชน               |                                |
+man's               |  ของมนุษย์               |                                |
+manifest            |  ชัดแจ้ง               |                                |
+orderly             |  ระเบียบเรียบร้อย               |                                |
+autonomous          |  ปกครองตนเอง               |                                |
+non-technologist    |  ไม่ใช้เทคโนโลยี               |                                |
+humanlike           |  เหมือนมนุษย์               |                                |
+humanitarian        |  มีมนุษยธรรม               |                                |
+organic             |  อินทรีย์               |                                |
+strong              |  แข็งแกร่ง               |                                |
+secure              |  ปลอดภัย               |                                |
+complete            |  สมบูรณ์               |                                |
+planet's            |  ของดาวเคราะห์               |                                |
+planetary           |  ดาวเคราะห์               |                                |
+world               |  ของโลก               |                                |
+world's             |  โลก               |                                |
