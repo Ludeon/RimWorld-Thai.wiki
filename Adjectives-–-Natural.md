@@ -1,21 +1,21 @@
 Word                | Translation              | Alternative                    | Note
 --------------------|--------------------------|--------------------------------|-------------------------------------
-big                 |                 |                                |
-rough               |                 |                                |
-harsh               |                 |                                |
-tall                |                 |                                |
-sharp               |                 |                                |
-craggy              |                 |                                |
-free                |                 |                                |
-prime               |                 |                                |
-small               |                 |                                |
-old                 |                 |                                |
-round               |                 |                                |
-strange             |                 |                                |
-wise                |                 |                                |
-icy                 |                 |                                |
-bad                 |                 |                                |
-good                |                 |                                |
-far                 |                 |                                |
-dead                |                 |                                |
-hardy               |                 |                                |
+big                 |  ใหญ่โต               |                                |
+rough               |  หยาบกร้าน               |                                |
+harsh               |  กระด้าง               |                                |
+tall                |  สูงชัน               |                                |
+sharp               |  แหลมคม               |                                |
+craggy              |  เป็นหินผา               |                                |
+free                |  อิสระ               |                                |
+prime               |  ชั้นยอด               |                                |
+small               |  เล็กน้อย               |                                |
+old                 |  แก่ชรา               |                                |
+round               |  กลม ๆ               |                                |
+strange             |  แปลกประหลาด               |                                |
+wise                |  เฉลียวฉลาด               |                                |
+icy                 |  เย็นชา               |                                |
+bad                 |  ร้ายกาจ               |                                |
+good                |  ดีเลิศ               |                                |
+far                 |  ไกลโพ้น               |                                |
+dead                |  ตาย               |                                |
+hardy               |  อดทน               |                                |
