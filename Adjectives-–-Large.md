@@ -1,0 +1,24 @@
+Word                | Translation              | Alternative                    | Note
+--------------------|--------------------------|--------------------------------|-------------------------------------
+large               |                 |                                |
+massive             |                 |                                |
+colossal            |                 |                                |
+enormous            |                 |                                |
+extensive           |                 |                                |
+gargantuan          |                 |                                |
+gigantic            |                 |                                |
+grand               |                 |                                |
+huge                |                 |                                |
+immense             |                 |                                |
+imposing            |                 |                                |
+mammoth             |                 |                                |
+impressive          |                 |                                |
+monumental          |                 |                                |
+substantial         |                 |                                |
+towering            |                 |                                |
+tremendous          |                 |                                |
+vast                |                 |                                |
+hulking             |                 |                                |
+mighty              |                 |                                |
+monstrous           |                 |                                |
+titanic             |                 |                                |
